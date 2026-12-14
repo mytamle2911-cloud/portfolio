@@ -1,0 +1,32 @@
+digraph Architecture {
+  graph [bgcolor="#111111", fontname="Arial", pad=".28", nodesep=".31", ranksep=".48", compound=true, newrank=true]
+  node [shape=box, style="filled,rounded", fillcolor="#202020", color="#747474", fontcolor="#f4f1e7", fontname="Arial", fontsize=13, margin=".18,.13"]
+  edge [color="#c4c1b6", fontcolor="#ede9dc", fontname="Arial", fontsize=11, arrowsize=.65]
+  user [label="L2 Support Consultant"]
+  subgraph cluster_presentation {
+    label="Presentation layer"; fontcolor="#f4f1e7"; color="#626262"; style=dashed
+    frontend [label="React Frontend (Vite)\nTicket Dashboard and AI Workspace"]
+  }
+  subgraph cluster_application {
+    label="Application layer · Python / Flask"; fontcolor="#f4f1e7"; color="#626262"; style=dashed
+    controller [label="Application Controller\nREST API"]
+    investigation [label="Incident Investigation\nEvidence Retrieval and Knowledge Reuse"]
+    ticket [label="Ticket Management\nResolution Capture and Knowledge Approval"]
+    communication [label="Customer Communication\nTimezone Matching and AI Email Draft"]
+    controller -> {investigation ticket communication}
+  }
+  subgraph cluster_data {
+    label="Data layer"; fontcolor="#f4f1e7"; color="#626262"; style=dashed
+    json [shape=cylinder, label="Local JSON\nTickets, system references, scenarios\nCustomer profiles, resolutions, knowledge articles"]
+  }
+  subgraph cluster_external {
+    label="External / simulated services"; fontcolor="#f4f1e7"; color="#626262"; style=dashed
+    gpt [label="GPT Luna API"]; service [label="Mock ServiceNow API"]
+  }
+  user -> frontend
+  frontend -> controller [dir=both, label="HTTP / JSON"]
+  investigation -> gpt [dir=both]
+  bus [shape=point, width=.06, height=.06, label="", color="#c4c1b6", fillcolor="#c4c1b6"]
+  investigation -> bus [dir=back]; bus -> {json service}
+  {rank=same; json; gpt; service}
+}

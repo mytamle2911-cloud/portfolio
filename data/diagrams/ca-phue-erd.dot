@@ -1,0 +1,19 @@
+digraph ERD {
+  graph [bgcolor="#111111", pad=.3, ranksep=.9, nodesep=.55, fontname=Arial]
+  node [shape=record, style=filled, fillcolor="#202020", color="#666666", fontcolor="#eeece2", fontname=Arial, margin=".22,.15"]
+  edge [color="#bab9b5", fontcolor="#eeece2", fontname=Arial, fontsize=11, arrowsize=.65]
+  cafes [label="{cafes|id (PK)\lname\laddress\larea\lprice_range\lopening_hours\lhas_wifi\lhas_power_outlets\l}"]
+  seats [label="{seats|id (PK)\lcafe_id (FK)\lseat_number\lcapacity\ltable_type\llocation_type\loccupancy_status\lis_active\lpurposes\l}"]
+  reservations [label="{reservations|id (PK)\lseat_id (FK)\lcustomer_id (FK)\lparty_size\lestimated_arrival_at\lstatus\lexpires_at\lchecked_in_at\l}"]
+  partners [label="{cafe_partners|id (PK)\luser_id (FK)\lcafe_id (FK)\lfull_name\lposition\lapplication_type\lstatus\l}"]
+  admins [label="{admin_users|user_id (PK, FK)\lcreated_at\l}"]
+  auth [label="{auth.users|id (PK)\lSupabase Auth\l}"]
+  {rank=same; cafes; auth}
+  {rank=same; seats; partners; admins}
+  cafes -> seats [label="cafe_id"]
+  cafes -> partners [label="cafe_id"]
+  seats -> reservations [label="seat_id"]
+  auth -> reservations [label="customer_id"]
+  auth -> partners [label="user_id"]
+  auth -> admins [label="user_id"]
+}

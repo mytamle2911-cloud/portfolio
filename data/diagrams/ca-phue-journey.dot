@@ -1,0 +1,14 @@
+digraph Journey {
+  graph [rankdir=LR, bgcolor="#111111", pad=.25, ranksep=.45, nodesep=.35, fontname=Arial]
+  node [shape=box, style="rounded,filled", fillcolor="#222222", color="#666666", fontcolor="#eeece2", fontname=Arial]
+  edge [color="#bab9b5", fontcolor="#eeece2", fontname=Arial, fontsize=11]
+  need [label="Need a suitable café"]
+  search [label="Search maps or\nsocial media"]
+  choose [label="Select a café"]
+  contact [label="Call or message\nto check seating"]
+  suitable [label="Suitable seating\navailable?", shape=diamond]
+  visit [label="Visit café"]
+  need -> search -> choose -> contact -> suitable
+  suitable -> visit [label="Yes"]
+  suitable -> search [label="No · repeat search and contact", color="#e8d5a8", fontcolor="#e8d5a8", style=dashed, constraint=false]
+}

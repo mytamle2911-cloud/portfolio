@@ -1,0 +1,2338 @@
+{
+  "schema_version": "1.0",
+  "dataset": "My Tam portfolio approved FAQ bank",
+  "languages": [
+    "en",
+    "vi"
+  ],
+  "faq_count": 60,
+  "notes": {
+    "approval": "English content approved by owner in conversation; Vietnamese translations and aliases prepared from that content, not separately owner-reviewed. Formatting normalized to Markdown. Internal product name removed from FAQ-012 question as well as FAQ-007.",
+    "sources": "Logical public source IDs, not verified URLs. Resolve against existing portfolio link allowlist; do not invent paths.",
+    "ids": "New FAQ IDs are not the legacy 29 FAQ IDs. Migrate by meaning and audit old aliases before replacing existing FAQ bank.",
+    "routing": "Exact normalized full-question matching; no fuzzy or substring match. Explicit analytical requests, false premises and secret-seeking requests must not be treated as factual aliases. Contextual follow-ups require resolved subject; never globally alias generic follow-ups."
+  },
+  "faqs": [
+    {
+      "id": "FAQ-001",
+      "category": "professional-profile-and-career",
+      "questions": {
+        "en": {
+          "canonical": "Who is My Tam?",
+          "aliases": [
+            "Who is she?",
+            "Tell me about My Tam",
+            "Introduce My Tam",
+            "My Tam at a glance",
+            "professional background"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm là ai?",
+          "aliases": [
+            "Giới thiệu về Tâm",
+            "Tâm là người như thế nào",
+            "Tam la ai?",
+            "Gioi thieu ve Tam",
+            "Tam la nguoi nhu the nao",
+            "Tổng quan hồ sơ"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam is a Technology & Innovation graduate from the University of Economics Ho Chi Minh City (UEH), graduating with an Excellent classification and a GPA of 3.74/4.0. She has six months of Business Analyst internship experience at Bosch Global Software Technologies Vietnam.\n\nHer core competencies include requirements analysis, product discovery, data-driven decision-making, and cross-functional collaboration. She is particularly interested in Product Ownership, Digital Transformation, and AI & Automation.",
+        "vi": "Tâm tốt nghiệp ngành Công nghệ và Đổi mới sáng tạo tại Đại học Kinh tế TP.HCM (UEH), xếp loại Xuất sắc với GPA 3.74/4.0. Tâm có sáu tháng thực tập Business Analyst tại Bosch Global Software Technologies Vietnam.\n\nNăng lực chính gồm phân tích yêu cầu, khám phá sản phẩm, ra quyết định dựa trên dữ liệu và phối hợp đa chức năng. Tâm đặc biệt quan tâm đến Product Ownership, chuyển đổi số, AI và tự động hóa."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-002",
+      "category": "professional-profile-and-career",
+      "questions": {
+        "en": {
+          "canonical": "How much professional experience does My Tam have?",
+          "aliases": [
+            "How many years of experience does she have?",
+            "How much work experience does she have?",
+            "How much professional experience does she have?",
+            "years of experience"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm có bao nhiêu kinh nghiệm làm việc?",
+          "aliases": [
+            "Tâm có bao nhiêu năm kinh nghiệm?",
+            "Kinh nghiệm làm việc của Tâm là bao lâu?",
+            "Tam co bao nhieu kinh nghiem lam viec?",
+            "Tam co bao nhieu nam kinh nghiem?",
+            "Kinh nghiem lam viec cua Tam la bao lau?",
+            "Tâm có bao nhiêu năm kinh nghiệm làm việc?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam has six months of professional experience as a Business Analyst Intern at Bosch, complemented by hands-on experience across academic, startup, and personal projects.\n\nHer experience covers requirements analysis, product enhancement, AI automation, UAT, and Agile collaboration.",
+        "vi": "Tâm có sáu tháng kinh nghiệm thực tập Business Analyst tại Bosch, cùng kinh nghiệm thực hành từ các dự án học thuật, startup và cá nhân.\n\nKinh nghiệm bao gồm phân tích yêu cầu, cải tiến sản phẩm, tự động hóa AI, UAT và phối hợp Agile."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-003",
+      "category": "professional-profile-and-career",
+      "questions": {
+        "en": {
+          "canonical": "What roles is My Tam looking for?",
+          "aliases": [
+            "What positions is she targeting?",
+            "What jobs is My Tam looking for?",
+            "What roles is she targeting?",
+            "career aspirations",
+            "career goals"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm đang tìm kiếm vị trí nào?",
+          "aliases": [
+            "Tâm muốn ứng tuyển vị trí nào?",
+            "Tâm đang tìm công việc gì?",
+            "Tam dang tim kiem vi tri nao?",
+            "Tam muon ung tuyen vi tri nao?",
+            "Tam dang tim cong viec gi?",
+            "Tâm đang tìm vị trí nào?",
+            "định hướng nghề nghiệp"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam is pursuing early-career opportunities in:\n\n- Business Analyst (BA)\n- Product Owner (PO)\n- Associate Product Manager (APM)\n- Product Analyst\n\nShe is also open to related opportunities in digital transformation, business innovation, and AI-enabled product development.",
+        "vi": "Tâm đang tìm kiếm các cơ hội đầu sự nghiệp ở các vị trí:\n\n- Business Analyst (BA)\n- Product Owner (PO)\n- Associate Product Manager (APM)\n- Product Analyst\n\nTâm cũng sẵn sàng cân nhắc các vị trí liên quan đến chuyển đổi số, đổi mới kinh doanh và phát triển sản phẩm ứng dụng AI."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-004",
+      "category": "professional-profile-and-career",
+      "questions": {
+        "en": {
+          "canonical": "Which industries is My Tam interested in?",
+          "aliases": [
+            "What industries does she prefer?",
+            "Is she open to different industries?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm quan tâm đến ngành nào?",
+          "aliases": [
+            "Tâm thích làm ngành nào?",
+            "Tâm có cởi mở với nhiều ngành không?",
+            "Tam quan tam den nganh nao?",
+            "Tam thich lam nganh nao?",
+            "Tam co coi mo voi nhieu nganh khong?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam is open to opportunities across industries. Her portfolio spans enterprise systems, automotive, mobility, education, food manufacturing, and consumer technology.\n\nShe is particularly interested in solving business problems through digital products, data, and emerging technologies.",
+        "vi": "Tâm cởi mở với cơ hội ở nhiều ngành. Portfolio bao gồm hệ thống doanh nghiệp, ô tô, giao thông, giáo dục, sản xuất thực phẩm và công nghệ tiêu dùng.\n\nTâm đặc biệt quan tâm đến giải quyết bài toán kinh doanh bằng sản phẩm số, dữ liệu và công nghệ mới."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-005",
+      "category": "professional-profile-and-career",
+      "questions": {
+        "en": {
+          "canonical": "What are My Tam's long-term career goals?",
+          "aliases": [
+            "What is her career direction?",
+            "What are her long term goals?"
+          ]
+        },
+        "vi": {
+          "canonical": "Mục tiêu nghề nghiệp dài hạn của Tâm là gì?",
+          "aliases": [
+            "Định hướng nghề nghiệp của Tâm là gì?",
+            "Tâm muốn phát triển sự nghiệp theo hướng nào?",
+            "Muc tieu nghe nghiep dai han cua Tam la gi?",
+            "Dinh huong nghe nghiep cua Tam la gi?",
+            "Tam muon phat trien su nghiep theo huong nao?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam aims to develop into a Product Owner with strong business, technical, and analytical capabilities.\n\nHer long-term interests include:\n\n- Product strategy and ownership.\n- Digital transformation.\n- AI and business process automation.\n- Data-driven product development.",
+        "vi": "Tâm hướng đến trở thành Product Owner có năng lực nghiệp vụ, kỹ thuật và phân tích vững vàng.\n\nĐịnh hướng dài hạn gồm:\n\n- Chiến lược và quản lý sản phẩm.\n- Chuyển đổi số.\n- AI và tự động hóa quy trình nghiệp vụ.\n- Phát triển sản phẩm dựa trên dữ liệu."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-006",
+      "category": "professional-profile-and-career",
+      "questions": {
+        "en": {
+          "canonical": "What is My Tam's professional value proposition?",
+          "aliases": [
+            "What is her professional value proposition?",
+            "What value does My Tam offer?"
+          ]
+        },
+        "vi": {
+          "canonical": "Giá trị nghề nghiệp mà Tâm mang lại là gì?",
+          "aliases": [
+            "Tâm mang lại giá trị gì?",
+            "Value proposition của Tâm là gì?",
+            "Gia tri nghe nghiep ma Tam mang lai la gi?",
+            "Tam mang lai gia tri gi?",
+            "Value proposition cua Tam la gi?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam combines three complementary capabilities:\n\n- **Business:** Understanding user needs and translating them into actionable requirements.\n- **Technology:** Applying AI, SQL, APIs, and automation to business problems.\n- **Product:** Connecting product discovery, solution design, and data-driven improvement.\n\nHer fast learning, adaptability, and ownership mindset support her ability to work across different business contexts.",
+        "vi": "Tâm kết hợp ba nhóm năng lực bổ trợ nhau:\n\n- **Business:** Hiểu nhu cầu người dùng và chuyển thành yêu cầu có thể triển khai.\n- **Technology:** Áp dụng AI, SQL, API và tự động hóa vào bài toán kinh doanh.\n- **Product:** Kết nối khám phá sản phẩm, thiết kế giải pháp và cải tiến dựa trên dữ liệu.\n\nKhả năng học nhanh, thích nghi và tinh thần ownership giúp Tâm làm việc trong nhiều bối cảnh kinh doanh."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-007",
+      "category": "bosch-work-experience",
+      "questions": {
+        "en": {
+          "canonical": "What did My Tam do at Bosch?",
+          "aliases": [
+            "What was her role at Bosch?",
+            "What are her Bosch responsibilities?",
+            "Tell me about her Bosch internship",
+            "What did she do at Bosch?",
+            "internship responsibilities"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm làm gì tại Bosch?",
+          "aliases": [
+            "Tâm làm vị trí gì ở Bosch?",
+            "Tâm thực tập Bosch làm những gì?",
+            "Tam lam gi tai Bosch?",
+            "Tam lam vi tri gi o Bosch?",
+            "Tam thuc tap Bosch lam nhung gi?",
+            "công việc thực tập"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam worked as a Business Analyst Intern at Bosch Global Software Technologies Vietnam, supporting an enterprise approval platform integrating SAP and non-SAP systems.\n\nHer key responsibilities included:\n\n- AI chatbot product enhancement.\n- Business requirements analysis and functional documentation.\n- AI-powered process automation.\n- Product performance monitoring.\n- UAT and Agile collaboration.",
+        "vi": "Tâm thực tập Business Analyst tại Bosch Global Software Technologies Vietnam, hỗ trợ nền tảng phê duyệt doanh nghiệp tích hợp SAP và non-SAP.\n\nCác trách nhiệm chính gồm:\n\n- Cải tiến sản phẩm AI chatbot.\n- Phân tích yêu cầu nghiệp vụ và tài liệu chức năng.\n- Tự động hóa quy trình bằng AI.\n- Theo dõi hiệu quả sản phẩm.\n- UAT và phối hợp Agile."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-008",
+      "category": "bosch-work-experience",
+      "questions": {
+        "en": {
+          "canonical": "How did My Tam gather and analyze business requirements at Bosch?",
+          "aliases": [
+            "How did she elicit requirements at Bosch?",
+            "How did she analyze business requirements at Bosch?",
+            "Requirements gathering experience",
+            "functional specifications",
+            "SRS and PRD",
+            "requirements elicitation"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm đã thu thập và phân tích yêu cầu nghiệp vụ tại Bosch như thế nào?",
+          "aliases": [
+            "Tâm thu thập requirements ở Bosch ra sao?",
+            "Tâm phân tích yêu cầu tại Bosch như thế nào?",
+            "Tam da thu thap va phan tich yeu cau nghiep vu tai Bosch nhu the nao?",
+            "Tam thu thap requirements o Bosch ra sao?",
+            "Tam phan tich yeu cau tai Bosch nhu the nao?",
+            "Kinh nghiệm thu thập và phân tích yêu cầu",
+            "viết tài liệu nghiệp vụ"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam combined qualitative and quantitative approaches:\n\n- **Qualitative:** User interviews, platform feedback, recurring support issues, and stakeholder discussions.\n- **Quantitative:** DAU, WAU, Stickiness, and user satisfaction ratings.\n- **Requirements definition:** Translated identified problems into functional requirements, SRS, user stories, and acceptance criteria.\n- **Stakeholder alignment:** Collaborated with product and technical teams to validate requirements and proposed solutions.",
+        "vi": "Tâm kết hợp phương pháp định tính và định lượng:\n\n- **Định tính:** Phỏng vấn người dùng, phản hồi trên nền tảng, vấn đề hỗ trợ thường gặp và trao đổi với stakeholders.\n- **Định lượng:** DAU, WAU, Stickiness và điểm đánh giá mức độ hài lòng.\n- **Xác định yêu cầu:** Chuyển vấn đề thành yêu cầu chức năng, SRS, user stories và acceptance criteria.\n- **Thống nhất yêu cầu:** Phối hợp với đội ngũ sản phẩm và kỹ thuật để xác thực yêu cầu và giải pháp đề xuất."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-009",
+      "category": "bosch-work-experience",
+      "questions": {
+        "en": {
+          "canonical": "How did My Tam improve the Bosch AI chatbot?",
+          "aliases": [
+            "What did My Tam do for the Bosch chatbot?",
+            "What problems did she identify in the Bosch chatbot, and how did she improve it?",
+            "How did My Tam identify and improve the chatbot adoption problems at Bosch?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm đã cải tiến AI chatbot tại Bosch như thế nào?",
+          "aliases": [
+            "Tâm đã làm gì với chatbot Bosch?",
+            "Tâm xác định vấn đề và cải tiến chatbot Bosch ra sao?",
+            "Tam da cai tien AI chatbot tai Bosch nhu the nao?",
+            "Tam da lam gi voi chatbot Bosch?",
+            "Tam xac dinh van de va cai tien chatbot Bosch ra sao?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam owned the business requirements for chatbot enhancements, identifying key adoption barriers through user interviews, platform feedback, and product metrics (DAU, WAU, Stickiness, and user ratings).\n\n| Identified problems | Proposed solutions |\n|---|---|\n| Irrelevant responses | RAG knowledge base, model and prompt evaluation |\n| Limited awareness of chatbot capabilities | Welcome messages and interface guidance |\n| Difficulty initiating interactions | Suggested prompts |\n\nShe translated findings into SRS and user stories, collaborated with AI specialists and the frontend developer, and supported UAT.\n\n**Key outcomes**\n\n- Active users increased from **300+ to 800+ within three months**.\n- Chatbot rating improved from **2.1 to 3.0 within three weeks**.",
+        "vi": "Tâm phụ trách yêu cầu nghiệp vụ cho các cải tiến chatbot, xác định rào cản sử dụng thông qua phỏng vấn người dùng, phản hồi trên nền tảng và product metrics (DAU, WAU, Stickiness, điểm đánh giá).\n\n| Vấn đề | Giải pháp đề xuất |\n|---|---|\n| Phản hồi chưa phù hợp | RAG knowledge base, đánh giá model và prompt |\n| Người dùng chưa hiểu khả năng chatbot | Welcome message và hướng dẫn giao diện |\n| Khó bắt đầu tương tác | Suggested prompts |\n\nTâm chuyển kết quả phân tích thành SRS và user stories, phối hợp với AI specialists và frontend developer, hỗ trợ UAT.\n\n**Kết quả chính**\n\n- Active users tăng từ **300+ lên 800+ trong ba tháng**.\n- Điểm đánh giá chatbot tăng từ **2.1 lên 3.0 trong ba tuần**."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-010",
+      "category": "bosch-work-experience",
+      "questions": {
+        "en": {
+          "canonical": "What were the results of the Bosch chatbot enhancement?",
+          "aliases": [
+            "What were the Bosch chatbot results?",
+            "What impact did the chatbot enhancement have?",
+            "What did she achieve at Bosch?",
+            "internship results",
+            "chatbot outcomes"
+          ]
+        },
+        "vi": {
+          "canonical": "Kết quả cải tiến chatbot tại Bosch là gì?",
+          "aliases": [
+            "Chatbot Bosch đạt kết quả gì?",
+            "Thành tích cải tiến chatbot Bosch là gì?",
+            "Ket qua cai tien chatbot tai Bosch la gi?",
+            "Chatbot Bosch dat ket qua gi?",
+            "Thanh tich cai tien chatbot Bosch la gi?",
+            "Thành tích tại Bosch",
+            "kết quả cải tiến chatbot"
+          ]
+        }
+      },
+      "answers": {
+        "en": "The chatbot enhancement achieved the following product outcomes:\n\n- **Active users:** 300+ → 800+ within 3 months.\n- **Chatbot rating:** 2.1 → 3.0 within 3 weeks.\n\nMy Tam contributed to these outcomes through requirements analysis, solution definition, stakeholder collaboration, and UAT.",
+        "vi": "Cải tiến chatbot ghi nhận các kết quả:\n\n- **Active users:** 300+ → 800+ trong ba tháng.\n- **Điểm đánh giá chatbot:** 2.1 → 3.0 trong ba tuần.\n\nTâm đóng góp thông qua phân tích yêu cầu, xác định giải pháp, phối hợp stakeholders và UAT."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-011",
+      "category": "bosch-work-experience",
+      "questions": {
+        "en": {
+          "canonical": "How did My Tam apply AI and automation at Bosch?",
+          "aliases": [
+            "How did she use Python and OpenAI API to improve operational efficiency?",
+            "What automation did she build at Bosch?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm đã ứng dụng AI và tự động hóa tại Bosch như thế nào?",
+          "aliases": [
+            "Tâm tự động hóa quy trình nào ở Bosch?",
+            "Tâm dùng Python và OpenAI API ở Bosch ra sao?",
+            "Tam da ung dung AI va tu dong hoa tai Bosch nhu the nao?",
+            "Tam tu dong hoa quy trinh nao o Bosch?",
+            "Tam dung Python va OpenAI API o Bosch ra sao?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam used Python and the OpenAI API to automate repetitive operational workflows.\n\n- Automated feedback classification across seven categories.\n- Streamlined feedback analysis and reporting.\n- Worked on follow-up detection, one-star feedback processing, and oneIDM data synchronization.\n\n**Key outcome:** Approximately 50% reduction in manual reporting effort.",
+        "vi": "Tâm sử dụng Python và OpenAI API để tự động hóa các quy trình vận hành lặp lại.\n\n- Tự động phân loại phản hồi theo bảy nhóm.\n- Tinh gọn phân tích và báo cáo phản hồi.\n- Tham gia xử lý follow-up detection, phản hồi một sao và đồng bộ dữ liệu oneIDM.\n\n**Kết quả chính:** Giảm khoảng 50% công sức báo cáo thủ công."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-012",
+      "category": "bosch-work-experience",
+      "questions": {
+        "en": {
+          "canonical": "What was My Tam’s contribution to the next-generation approval platform?",
+          "aliases": [
+            "What did she do for the next-generation platform?",
+            "What was her contribution to the next-gen approval platform?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm đóng góp gì cho nền tảng phê duyệt thế hệ tiếp theo?",
+          "aliases": [
+            "Tâm làm gì trong dự án Next Gen ở Bosch?",
+            "Tâm đóng góp gì cho nền tảng phê duyệt mới?",
+            "Tam dong gop gi cho nen tang phe duyet the he tiep theo?",
+            "Tam lam gi trong du an Next Gen o Bosch?",
+            "Tam dong gop gi cho nen tang phe duyet moi?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam supported the requirements definition for the next-generation enterprise approval platform.\n\n- Analyzed AS-IS and TO-BE workflows.\n- Defined business rules and functional requirements for two subsystems.\n- Prepared PRD, user stories, and acceptance criteria.\n- Proposed product success metrics.\n- Collaborated with a seven-member product team using Azure DevOps.",
+        "vi": "Tâm hỗ trợ xác định yêu cầu cho nền tảng phê duyệt doanh nghiệp thế hệ tiếp theo.\n\n- Phân tích quy trình AS-IS và TO-BE.\n- Xác định business rules và yêu cầu chức năng cho hai phân hệ.\n- Chuẩn bị PRD, user stories và acceptance criteria.\n- Đề xuất chỉ số thành công của sản phẩm.\n- Phối hợp với đội sản phẩm bảy thành viên qua Azure DevOps."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-013",
+      "category": "bosch-work-experience",
+      "questions": {
+        "en": {
+          "canonical": "What product metrics did My Tam work with at Bosch?",
+          "aliases": [
+            "What KPIs did she track at Bosch?",
+            "What product analytics metrics did she use?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm đã làm việc với những product metrics nào tại Bosch?",
+          "aliases": [
+            "Tâm theo dõi KPI nào tại Bosch?",
+            "Tâm dùng những chỉ số sản phẩm nào?",
+            "Tam da lam viec voi nhung product metrics nao tai Bosch?",
+            "Tam theo doi KPI nao tai Bosch?",
+            "Tam dung nhung chi so san pham nao?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam worked with product performance dashboards covering:\n\n- **DAU, WAU, MAU:** Active user measurement.\n- **Stickiness:** Frequency and consistency of product usage.\n- **Handled Rate:** Task-handling performance.\n- **CSAT:** User satisfaction.\n\nShe used product metrics and user feedback to identify improvement opportunities and support product decisions.",
+        "vi": "Tâm làm việc với dashboard hiệu quả sản phẩm gồm:\n\n- **DAU, WAU, MAU:** Đo số người dùng hoạt động.\n- **Stickiness:** Tần suất và tính nhất quán trong sử dụng sản phẩm.\n- **Handled Rate:** Hiệu quả xử lý tác vụ.\n- **CSAT:** Mức độ hài lòng của người dùng.\n\nTâm sử dụng các chỉ số và phản hồi người dùng để xác định cơ hội cải tiến và hỗ trợ quyết định sản phẩm."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-014",
+      "category": "bosch-work-experience",
+      "questions": {
+        "en": {
+          "canonical": "What experience does My Tam have with UAT?",
+          "aliases": [
+            "Has she done UAT?",
+            "How did she support user acceptance testing?",
+            "UAT experience",
+            "user acceptance testing",
+            "test case design"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm có kinh nghiệm UAT như thế nào?",
+          "aliases": [
+            "Tâm đã làm UAT chưa?",
+            "Tâm hỗ trợ kiểm thử chấp nhận người dùng như thế nào?",
+            "Tam co kinh nghiem UAT nhu the nao?",
+            "Tam da lam UAT chua?",
+            "Tam ho tro kiem thu chap nhan nguoi dung nhu the nao?",
+            "Kinh nghiệm UAT",
+            "thiết kế test case"
+          ]
+        }
+      },
+      "answers": {
+        "en": "At Bosch, My Tam supported User Acceptance Testing by:\n\n- Translating functional requirements into test scenarios.\n- Applying AI-assisted test case design.\n- Supporting UAT preparation and tracking.\n- Collaborating with technical stakeholders to clarify requirements and expected system behavior.",
+        "vi": "Tại Bosch, Tâm hỗ trợ User Acceptance Testing (UAT) thông qua:\n\n- Chuyển yêu cầu chức năng thành test scenarios.\n- Áp dụng AI-assisted test case design.\n- Hỗ trợ chuẩn bị và theo dõi UAT.\n- Phối hợp với stakeholders kỹ thuật để làm rõ yêu cầu và hành vi kỳ vọng của hệ thống."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-015",
+      "category": "bosch-work-experience",
+      "questions": {
+        "en": {
+          "canonical": "What Agile experience does My Tam have?",
+          "aliases": [
+            "Does she have Agile experience?",
+            "Has she worked in Scrum?",
+            "Agile experience",
+            "Scrum experience",
+            "sprint experience"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm có kinh nghiệm Agile như thế nào?",
+          "aliases": [
+            "Tâm đã làm Agile chưa?",
+            "Tâm có kinh nghiệm Scrum không?",
+            "Tam co kinh nghiem Agile nhu the nao?",
+            "Tam da lam Agile chua?",
+            "Tam co kinh nghiem Scrum khong?",
+            "Kinh nghiệm Agile Scrum",
+            "kinh nghiệm sprint"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam gained hands-on Agile experience at Bosch through:\n\n- Sprint Planning.\n- Daily Stand-ups.\n- Sprint Reviews and product demos.\n- User story and task management using Azure DevOps.\n- Cross-functional collaboration with product, AI, and development teams.",
+        "vi": "Tâm có kinh nghiệm thực hành Agile tại Bosch thông qua:\n\n- Sprint Planning.\n- Daily Stand-ups.\n- Sprint Reviews và product demos.\n- Quản lý user stories và tasks bằng Azure DevOps.\n- Phối hợp với đội sản phẩm, AI và phát triển."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-016",
+      "category": "bosch-work-experience",
+      "questions": {
+        "en": {
+          "canonical": "What experience does My Tam have with SAP?",
+          "aliases": [
+            "What experience does she have with SAP and enterprise systems?",
+            "Does she know SAP?",
+            "SAP experience",
+            "ERP experience",
+            "SAP implementation experience"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm có kinh nghiệm gì với SAP?",
+          "aliases": [
+            "Tâm đã làm việc với SAP chưa?",
+            "Tâm có kinh nghiệm hệ thống doanh nghiệp nào?",
+            "Tam co kinh nghiem gi voi SAP?",
+            "Tam da lam viec voi SAP chua?",
+            "Tam co kinh nghiem he thong doanh nghiep nao?",
+            "Tâm có kinh nghiệm SAP không?",
+            "kinh nghiệm ERP"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam’s SAP exposure includes:\n\n- **Bosch:** Business requirements analysis for an enterprise approval platform integrating SAP and non-SAP systems.\n- **LC Foods:** Proposed SAP S/4HANA extensions for ESG procurement and supplier traceability.\n- **SAP BTP Hackathon:** Leave Request Ledger prototype, achieving Top 5 in Vietnam and proposing a reduction from six manual process steps to one.\n\nHer experience focuses on business process analysis, requirements, and solution design.",
+        "vi": "Kinh nghiệm tiếp cận SAP của Tâm gồm:\n\n- **Bosch:** Phân tích yêu cầu cho nền tảng phê duyệt doanh nghiệp tích hợp SAP và non-SAP.\n- **LC Foods:** Đề xuất mở rộng SAP S/4HANA cho thu mua ESG và truy xuất nguồn gốc nhà cung cấp.\n- **SAP BTP Hackathon:** Prototype Leave Request Ledger, đạt Top 5 Việt Nam và đề xuất giảm quy trình thủ công từ sáu bước xuống một bước.\n\nKinh nghiệm tập trung vào phân tích quy trình nghiệp vụ, yêu cầu và thiết kế giải pháp."
+      },
+      "sources": [
+        "cv",
+        "lc-foods"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-017",
+      "category": "skills-and-competencies",
+      "questions": {
+        "en": {
+          "canonical": "What Business Analysis skills does My Tam have?",
+          "aliases": [
+            "What are her BA skills?",
+            "What business analyst skills does she have?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm có những kỹ năng Business Analysis nào?",
+          "aliases": [
+            "Tâm có kỹ năng BA gì?",
+            "Các kỹ năng phân tích nghiệp vụ của Tâm là gì?",
+            "Tam co nhung ky nang Business Analysis nao?",
+            "Tam co ky nang BA gi?",
+            "Cac ky nang phan tich nghiep vu cua Tam la gi?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam developed practical Business Analysis skills through her Bosch internship and portfolio projects:\n\n- Requirements elicitation and analysis.\n- AS-IS/TO-BE process mapping.\n- SRS, PRD, user stories, and acceptance criteria.\n- Business rules and functional requirements.\n- Wireframing and user flow design.\n- AI-assisted test case design and UAT support.\n- Stakeholder and cross-functional collaboration.",
+        "vi": "Tâm phát triển kỹ năng Business Analysis qua kỳ thực tập Bosch và các dự án:\n\n- Thu thập và phân tích yêu cầu.\n- Mô hình hóa quy trình AS-IS/TO-BE.\n- SRS, PRD, user stories và acceptance criteria.\n- Business rules và yêu cầu chức năng.\n- Wireframe và thiết kế user flow.\n- AI-assisted test case design và hỗ trợ UAT.\n- Phối hợp stakeholders và các nhóm chức năng."
+      },
+      "sources": [
+        "cv",
+        "lc-foods",
+        "ai-ticket-agent"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-018",
+      "category": "skills-and-competencies",
+      "questions": {
+        "en": {
+          "canonical": "What Product Ownership skills does My Tam have?",
+          "aliases": [
+            "What are her PO skills?",
+            "What product ownership competencies does she have?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm có những kỹ năng Product Ownership nào?",
+          "aliases": [
+            "Tâm có kỹ năng PO gì?",
+            "Tâm có năng lực quản lý sản phẩm nào?",
+            "Tam co nhung ky nang Product Ownership nao?",
+            "Tam co ky nang PO gi?",
+            "Tam co nang luc quan ly san pham nao?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam has developed Product Ownership competencies through professional and project-based experience:\n\n- **Product discovery:** User research, problem identification, and needs validation.\n- **Product analytics:** Data-driven product improvement at Bosch.\n- **Product planning:** Roadmap and MVP definition in DIGI and cà phuê.\n- **Product delivery:** Requirements definition, Agile collaboration, and UAT.\n- **Product strategy:** Business model and go-to-market planning in DIGI and Schaeffler.",
+        "vi": "Tâm phát triển năng lực Product Ownership qua kinh nghiệm làm việc và dự án:\n\n- **Product discovery:** Nghiên cứu người dùng, xác định vấn đề và kiểm chứng nhu cầu.\n- **Product analytics:** Cải tiến sản phẩm dựa trên dữ liệu tại Bosch.\n- **Product planning:** Xác định roadmap và MVP ở DIGI và cà phuê.\n- **Product delivery:** Xác định yêu cầu, phối hợp Agile và UAT.\n- **Product strategy:** Mô hình kinh doanh và kế hoạch go-to-market ở DIGI và Schaeffler."
+      },
+      "sources": [
+        "cv",
+        "digi",
+        "cap-hue",
+        "schaeffler"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-019",
+      "category": "skills-and-competencies",
+      "questions": {
+        "en": {
+          "canonical": "Does My Tam know SQL?",
+          "aliases": [
+            "Does she know SQL?",
+            "What is her SQL proficiency?",
+            "Does My Tam have SQL skills?",
+            "Can she use SQL?",
+            "SQL proficiency",
+            "database modeling experience",
+            "ERD",
+            "SQL certification"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm có biết SQL không?",
+          "aliases": [
+            "Tâm có kỹ năng SQL không?",
+            "Trình độ SQL của Tâm như thế nào?",
+            "Tâm biết SQL không?",
+            "Tam co biet SQL khong?",
+            "Tam co ky nang SQL khong?",
+            "Trinh do SQL cua Tam nhu the nao?",
+            "Tam biet SQL khong?",
+            "kinh nghiệm thiết kế cơ sở dữ liệu",
+            "chứng chỉ SQL của Tâm"
+          ]
+        }
+      },
+      "answers": {
+        "en": "Yes. My Tam has foundational SQL proficiency, supported by both formal learning and practical application.\n\n- **Certification:** SQL for Data Analysis and Business Insights — Coursera.\n- **Practical application:** Used PostgreSQL and Supabase in cà phuê to design relational databases, create ERDs, manage seating availability and reservation requests, and implement Row-Level Security (RLS).",
+        "vi": "Tâm có kiến thức SQL cơ bản, được củng cố thông qua đào tạo và ứng dụng thực tế.\n\n- **Chứng chỉ:** SQL for Data Analysis and Business Insights — Coursera.\n- **Ứng dụng thực tế:** Sử dụng PostgreSQL và Supabase trong dự án cà phuê để thiết kế cơ sở dữ liệu quan hệ, xây dựng ERD, quản lý tình trạng chỗ ngồi, yêu cầu đặt chỗ và áp dụng Row-Level Security (RLS)."
+      },
+      "sources": [
+        "cv",
+        "cap-hue"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-020",
+      "category": "skills-and-competencies",
+      "questions": {
+        "en": {
+          "canonical": "How has My Tam applied Python?",
+          "aliases": [
+            "Does she know Python?",
+            "What has she used Python for?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm đã ứng dụng Python như thế nào?",
+          "aliases": [
+            "Tâm có biết Python không?",
+            "Tâm dùng Python để làm gì?",
+            "Tam da ung dung Python nhu the nao?",
+            "Tam co biet Python khong?",
+            "Tam dung Python de lam gi?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam has applied Python across business automation, data analysis, and AI development:\n\n- **Bosch:** Automated feedback classification and reporting using Python and the OpenAI API, reducing manual reporting effort by approximately 50%.\n- **GrabMate:** Applied machine learning to transportation cost estimation.\n- **AI Ticket Agent:** Developed an AI-powered incident investigation prototype.\n- **Academic research:** Data preparation and quantitative analysis.",
+        "vi": "Tâm ứng dụng Python trong tự động hóa nghiệp vụ, phân tích dữ liệu và phát triển AI:\n\n- **Bosch:** Tự động phân loại và báo cáo phản hồi bằng Python và OpenAI API, giảm khoảng 50% công sức báo cáo thủ công.\n- **GrabMate:** Áp dụng machine learning để ước tính chi phí di chuyển.\n- **AI Ticket Agent:** Phát triển prototype điều tra sự cố bằng AI.\n- **Nghiên cứu học thuật:** Chuẩn bị dữ liệu và phân tích định lượng."
+      },
+      "sources": [
+        "cv",
+        "grabmate",
+        "ai-ticket-agent"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-021",
+      "category": "skills-and-competencies",
+      "questions": {
+        "en": {
+          "canonical": "What experience does My Tam have with AI and automation?",
+          "aliases": [
+            "What are her AI skills?",
+            "What AI experience does she have?",
+            "AI experience",
+            "AI automation skills",
+            "OpenAI API experience",
+            "chatbot development experience"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm có kinh nghiệm AI và tự động hóa như thế nào?",
+          "aliases": [
+            "Tâm có kỹ năng AI gì?",
+            "Tâm đã ứng dụng AI như thế nào?",
+            "Tam co kinh nghiem AI va tu dong hoa nhu the nao?",
+            "Tam co ky nang AI gi?",
+            "Tam da ung dung AI nhu the nao?",
+            "Kinh nghiệm AI",
+            "tự động hóa AI",
+            "kinh nghiệm OpenAI API"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam has applied AI to practical business and product problems:\n\n- **Bosch:** RAG chatbot enhancement and automated feedback classification.\n- **AI Ticket Agent:** AI-assisted ticket investigation, knowledge retrieval, and human verification.\n- **cà phuê:** AI-powered interpretation of customer seating preferences.\n- **GrabMate:** Machine learning-based transportation cost estimation.\n\nHer focus is on identifying business problems, defining AI-enabled solutions, and evaluating their practical value.",
+        "vi": "Tâm ứng dụng AI vào các bài toán kinh doanh và sản phẩm thực tế:\n\n- **Bosch:** Cải tiến chatbot RAG và tự động phân loại phản hồi.\n- **AI Ticket Agent:** Điều tra ticket với AI, truy xuất tri thức và xác minh bởi con người.\n- **cà phuê:** Dùng AI để hiểu nhu cầu chỗ ngồi của khách.\n- **GrabMate:** Ước tính chi phí di chuyển bằng machine learning.\n\nTâm tập trung xác định bài toán, định nghĩa giải pháp ứng dụng AI và đánh giá giá trị thực tiễn."
+      },
+      "sources": [
+        "cv",
+        "ai-ticket-agent",
+        "cap-hue",
+        "grabmate"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-022",
+      "category": "skills-and-competencies",
+      "questions": {
+        "en": {
+          "canonical": "Does My Tam have experience working with APIs?",
+          "aliases": [
+            "What APIs has she used?",
+            "Has she integrated APIs?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm có kinh nghiệm làm việc với API không?",
+          "aliases": [
+            "Tâm đã dùng API nào?",
+            "Tâm có biết tích hợp API không?",
+            "Tam co kinh nghiem lam viec voi API khong?",
+            "Tam da dung API nao?",
+            "Tam co biet tich hop API khong?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "Yes. My Tam has hands-on experience integrating APIs into product solutions:\n\n- **OpenAI API:** AI classification, workflow automation, and AI-powered product features.\n- **OpenStreetMap/Nominatim API:** Location search and geocoding in GrabMate.\n\nShe has applied APIs to address specific product requirements and connect external capabilities with application workflows.",
+        "vi": "Tâm có kinh nghiệm tích hợp API vào giải pháp sản phẩm:\n\n- **OpenAI API:** Phân loại bằng AI, tự động hóa quy trình và tính năng sản phẩm ứng dụng AI.\n- **OpenStreetMap/Nominatim API:** Tìm kiếm địa điểm và geocoding trong GrabMate.\n\nTâm áp dụng API để đáp ứng yêu cầu sản phẩm cụ thể và kết nối các khả năng bên ngoài với luồng ứng dụng."
+      },
+      "sources": [
+        "cv",
+        "grabmate",
+        "cap-hue",
+        "ai-ticket-agent"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-023",
+      "category": "skills-and-competencies",
+      "questions": {
+        "en": {
+          "canonical": "What data analysis experience does My Tam have?",
+          "aliases": [
+            "What are her data analysis skills?",
+            "Does she have data analytics experience?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm có kinh nghiệm phân tích dữ liệu như thế nào?",
+          "aliases": [
+            "Tâm có kỹ năng data analysis nào?",
+            "Tâm đã phân tích dữ liệu ra sao?",
+            "Tam co kinh nghiem phan tich du lieu nhu the nao?",
+            "Tam co ky nang data analysis nao?",
+            "Tam da phan tich du lieu ra sao?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam has applied data analysis in professional, product, and academic contexts:\n\n- **Product analytics:** DAU, WAU, MAU, Stickiness, Handled Rate, and CSAT at Bosch.\n- **Exploratory Data Analysis (EDA):** Data exploration, pattern identification, and descriptive analysis.\n- **Quantitative research:** Statistical analysis and PLS-SEM using SPSS and SmartPLS.\n- **Predictive analytics:** Machine learning-based cost estimation in GrabMate.\n- **Data visualization:** Performance dashboards and analytical reporting.\n\nHer analytical toolkit includes Python, SQL, Excel, Tableau, SPSS, and SmartPLS.",
+        "vi": "Tâm ứng dụng phân tích dữ liệu trong công việc, sản phẩm và nghiên cứu:\n\n- **Product analytics:** DAU, WAU, MAU, Stickiness, Handled Rate và CSAT tại Bosch.\n- **Exploratory Data Analysis (EDA):** Khám phá dữ liệu, nhận diện xu hướng và phân tích mô tả.\n- **Nghiên cứu định lượng:** Phân tích thống kê và PLS-SEM bằng SPSS, SmartPLS.\n- **Phân tích dự báo:** Ước tính chi phí di chuyển bằng machine learning trong GrabMate.\n- **Trực quan hóa dữ liệu:** Dashboard hiệu quả và báo cáo phân tích.\n\nCông cụ gồm Python, SQL, Excel, Tableau, SPSS và SmartPLS."
+      },
+      "sources": [
+        "cv",
+        "grabmate"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-024",
+      "category": "skills-and-competencies",
+      "questions": {
+        "en": {
+          "canonical": "What project management experience does My Tam have?",
+          "aliases": [
+            "What are her project management skills?",
+            "Has she managed projects?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm có kinh nghiệm quản lý dự án như thế nào?",
+          "aliases": [
+            "Tâm có kỹ năng quản lý dự án gì?",
+            "Tâm đã quản lý dự án nào?",
+            "Tam co kinh nghiem quan ly du an nhu the nao?",
+            "Tam co ky nang quan ly du an gi?",
+            "Tam da quan ly du an nao?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam combines formal project management training with hands-on leadership experience.\n\n**Certification:** Google Project Management — Coursera.\n\n**Practical experience:**\n\n- **LC Foods:** Led a 10-member team.\n- **Schaeffler:** Led a nine-member team.\n- **GrabMate:** Led a seven-member team across four Agile sprints over ten weeks.\n- **Bosch:** Participated in Agile delivery and managed user stories and tasks using Azure DevOps.\n\nShe has applied WBS, RACI, task allocation, timeline planning, and progress tracking.",
+        "vi": "Tâm kết hợp đào tạo quản lý dự án với kinh nghiệm lãnh đạo thực tế.\n\n**Chứng chỉ:** Google Project Management — Coursera.\n\n**Kinh nghiệm thực tế:**\n\n- **LC Foods:** Dẫn dắt đội 10 thành viên.\n- **Schaeffler:** Dẫn dắt đội chín thành viên.\n- **GrabMate:** Dẫn dắt đội bảy thành viên qua bốn sprint Agile trong mười tuần.\n- **Bosch:** Tham gia Agile delivery và quản lý user stories, tasks bằng Azure DevOps.\n\nTâm đã áp dụng WBS, RACI, phân công công việc, lập timeline và theo dõi tiến độ."
+      },
+      "sources": [
+        "cv",
+        "lc-foods",
+        "schaeffler",
+        "grabmate"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-025",
+      "category": "skills-and-competencies",
+      "questions": {
+        "en": {
+          "canonical": "What UI/UX and Design Thinking experience does My Tam have?",
+          "aliases": [
+            "Does she have UI UX skills?",
+            "How does she apply Design Thinking?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm có kinh nghiệm UI/UX và Design Thinking như thế nào?",
+          "aliases": [
+            "Tâm có kỹ năng UI UX không?",
+            "Tâm áp dụng Design Thinking như thế nào?",
+            "Tam co kinh nghiem UI/UX va Design Thinking nhu the nao?",
+            "Tam co ky nang UI UX khong?",
+            "Tam ap dung Design Thinking nhu the nao?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam applies user-centered design to product discovery and solution definition.\n\n- User research and problem identification.\n- User personas and customer journey mapping.\n- User flows and wireframing.\n- Prototyping and user feedback collection.\n\nShe has applied these approaches across DIGI, cà phuê, and Schaeffler, using Figma and other prototyping tools.",
+        "vi": "Tâm áp dụng thiết kế lấy người dùng làm trung tâm trong khám phá sản phẩm và xác định giải pháp.\n\n- Nghiên cứu người dùng và xác định vấn đề.\n- User personas và customer journey mapping.\n- User flows và wireframe.\n- Prototyping và thu thập phản hồi.\n\nTâm áp dụng các phương pháp này trong DIGI, cà phuê và Schaeffler bằng Figma cùng các công cụ prototyping khác."
+      },
+      "sources": [
+        "cv",
+        "digi",
+        "cap-hue",
+        "schaeffler"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-026",
+      "category": "skills-and-competencies",
+      "questions": {
+        "en": {
+          "canonical": "What tools and technologies does My Tam work with?",
+          "aliases": [
+            "What tools does she use?",
+            "What is her technology stack?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm sử dụng những công cụ và công nghệ nào?",
+          "aliases": [
+            "Tâm dùng công cụ gì?",
+            "Tech stack của Tâm là gì?",
+            "Tam su dung nhung cong cu va cong nghe nao?",
+            "Tam dung cong cu gi?",
+            "Tech stack cua Tam la gi?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "| Category | Tools |\n|---|---|\n| Business Analysis | Figma, Draw.io, Notion |\n| Agile & Project Management | Azure DevOps, Notion, Excel |\n| Data & Analytics | SQL, Python, Tableau, Excel |\n| Academic Research | SPSS, SmartPLS |\n| AI & Automation | OpenAI API, Codex, Claude, Antigravity |\n| Product Development | Supabase, GitHub, Vercel |\n| Design | Figma, Photoshop, Canva |\n\nShe applies these tools according to business requirements and project needs, rather than claiming advanced expertise in every technology.",
+        "vi": "| Nhóm | Công cụ |\n|---|---|\n| Business Analysis | Figma, Draw.io, Notion |\n| Agile & Project Management | Azure DevOps, Notion, Excel |\n| Data & Analytics | SQL, Python, Tableau, Excel |\n| Nghiên cứu học thuật | SPSS, SmartPLS |\n| AI & Automation | OpenAI API, Codex, Claude, Antigravity |\n| Phát triển sản phẩm | Supabase, GitHub, Vercel |\n| Thiết kế | Figma, Photoshop, Canva |\n\nTâm áp dụng công cụ theo yêu cầu nghiệp vụ và nhu cầu dự án, không khẳng định thành thạo chuyên sâu tất cả công nghệ."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-027",
+      "category": "strengths-and-working-style",
+      "questions": {
+        "en": {
+          "canonical": "What are My Tam's strengths?",
+          "aliases": [
+            "What are her strengths?",
+            "What is she good at?",
+            "key strengths",
+            "professional strengths"
+          ]
+        },
+        "vi": {
+          "canonical": "Điểm mạnh của Tâm là gì?",
+          "aliases": [
+            "Tâm có điểm mạnh nào?",
+            "Thế mạnh của Tâm là gì?",
+            "Diem manh cua Tam la gi?",
+            "Tam co diem manh nao?",
+            "The manh cua Tam la gi?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam identifies eight core personal strengths:\n\n- **Fast learning:** Quickly acquires new knowledge and applies it to practical problems.\n- **Adaptability:** Comfortable working across industries, technologies, and business contexts.\n- **Ownership mindset:** Takes responsibility for assigned work and outcomes.\n- **Structured problem-solving:** Breaks complex problems into actionable components.\n- **Data-driven thinking:** Supports decisions with evidence.\n- **Leadership:** Coordinates teams toward shared objectives.\n- **Proactiveness:** Actively identifies improvement opportunities.\n- **Continuous improvement:** Seeks feedback and refines her approach.",
+        "vi": "Tâm tự xác định tám điểm mạnh chính:\n\n- **Học nhanh:** Tiếp thu kiến thức mới và áp dụng vào bài toán thực tế.\n- **Thích nghi:** Linh hoạt với nhiều ngành, công nghệ và bối cảnh kinh doanh.\n- **Ownership:** Chịu trách nhiệm với công việc và kết quả được giao.\n- **Giải quyết vấn đề có cấu trúc:** Chia vấn đề phức tạp thành các phần có thể xử lý.\n- **Tư duy dựa trên dữ liệu:** Hỗ trợ quyết định bằng bằng chứng.\n- **Lãnh đạo:** Điều phối đội nhóm hướng đến mục tiêu chung.\n- **Chủ động:** Tìm kiếm cơ hội cải tiến.\n- **Cải tiến liên tục:** Tiếp nhận phản hồi và điều chỉnh cách làm."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-028",
+      "category": "strengths-and-working-style",
+      "questions": {
+        "en": {
+          "canonical": "What are My Tam's weaknesses?",
+          "aliases": [
+            "What are her weaknesses?",
+            "What are her areas for improvement?",
+            "areas for improvement",
+            "development areas"
+          ]
+        },
+        "vi": {
+          "canonical": "Điểm yếu của Tâm là gì?",
+          "aliases": [
+            "Tâm có điểm yếu nào?",
+            "Tâm cần cải thiện những gì?",
+            "Diem yeu cua Tam la gi?",
+            "Tam co diem yeu nao?",
+            "Tam can cai thien nhung gi?",
+            "cần cải thiện gì?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam has identified four personal development areas:\n\n- Spending too much time refining details.\n- Managing project scope and avoiding unnecessary complexity.\n- Taking on too many responsibilities.\n- Setting excessively high expectations for herself.\n\nShe is working to improve these areas through better prioritization, timeboxing, delegation, and clearer acceptance criteria.",
+        "vi": "Tâm tự xác định bốn điểm cần cải thiện:\n\n- Dành quá nhiều thời gian trau chuốt chi tiết.\n- Quản lý phạm vi dự án và tránh phức tạp hóa không cần thiết.\n- Đảm nhận quá nhiều trách nhiệm.\n- Đặt kỳ vọng quá cao cho bản thân.\n\nTâm đang cải thiện thông qua ưu tiên công việc, timeboxing, phân quyền và acceptance criteria rõ ràng hơn."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-029",
+      "category": "strengths-and-working-style",
+      "questions": {
+        "en": {
+          "canonical": "How does My Tam demonstrate fast learning and adaptability?",
+          "aliases": [
+            "How does she learn new things?",
+            "Can she adapt to unfamiliar technology?",
+            "fast learning example",
+            "adaptability example"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm thể hiện khả năng học nhanh và thích nghi như thế nào?",
+          "aliases": [
+            "Tâm học công nghệ mới như thế nào?",
+            "Tâm thích nghi với lĩnh vực mới ra sao?",
+            "Tam the hien kha nang hoc nhanh va thich nghi nhu the nao?",
+            "Tam hoc cong nghe moi nhu the nao?",
+            "Tam thich nghi voi linh vuc moi ra sao?",
+            "Tâm học lĩnh vực mới thế nào?",
+            "ví dụ học nhanh"
+          ]
+        }
+      },
+      "answers": {
+        "en": "During her Bosch internship, My Tam entered the AI chatbot domain without prior experience in chatbot evaluation.\n\nShe proactively:\n\n- Researched chatbot evaluation methods and performance metrics.\n- Explored response accuracy, latency, hallucination, and support efficiency.\n- Applied newly acquired knowledge to evaluate chatbot behavior and recommend improvements.\n- Collaborated with AI specialists and developers to translate findings into product requirements.\n\nThis demonstrates her ability to learn unfamiliar technologies and apply them to business problems.",
+        "vi": "Trong kỳ thực tập Bosch, Tâm tiếp cận lĩnh vực AI chatbot khi chưa có kinh nghiệm đánh giá chatbot.\n\nTâm chủ động:\n\n- Tìm hiểu phương pháp và chỉ số đánh giá chatbot.\n- Nghiên cứu độ chính xác phản hồi, latency, hallucination và hiệu quả hỗ trợ.\n- Áp dụng kiến thức mới để đánh giá chatbot và đề xuất cải tiến.\n- Phối hợp với AI specialists và developers để chuyển phát hiện thành yêu cầu sản phẩm.\n\nĐiều này thể hiện khả năng học công nghệ mới và áp dụng vào bài toán kinh doanh."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-030",
+      "category": "strengths-and-working-style",
+      "questions": {
+        "en": {
+          "canonical": "What is My Tam's leadership style?",
+          "aliases": [
+            "How does she lead a team?",
+            "What is her leadership approach?",
+            "How does she lead teams?",
+            "leadership style",
+            "task allocation",
+            "delegation"
+          ]
+        },
+        "vi": {
+          "canonical": "Phong cách lãnh đạo của Tâm là gì?",
+          "aliases": [
+            "Tâm lãnh đạo đội nhóm như thế nào?",
+            "Tâm phân công công việc ra sao?",
+            "Phong cach lanh dao cua Tam la gi?",
+            "Tam lanh dao doi nhom nhu the nao?",
+            "Tam phan cong cong viec ra sao?",
+            "Phong cách lãnh đạo của Tâm",
+            "cách phân công công việc"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam adopts a collaborative and structured leadership approach:\n\n- Understands team members’ strengths and assigns responsibilities accordingly.\n- Defines clear deliverables, ownership, and deadlines.\n- Uses frameworks such as WBS and RACI to organize work.\n- Tracks progress through shared planning tools.\n- Encourages open communication and collective problem-solving.\n\nShe has applied this approach while leading project teams of seven to ten members.",
+        "vi": "Tâm có phong cách lãnh đạo hợp tác và có cấu trúc:\n\n- Hiểu thế mạnh thành viên để phân công phù hợp.\n- Xác định deliverables, người phụ trách và deadline rõ ràng.\n- Sử dụng WBS và RACI để tổ chức công việc.\n- Theo dõi tiến độ qua công cụ lập kế hoạch chung.\n- Khuyến khích trao đổi cởi mở và cùng giải quyết vấn đề.\n\nTâm áp dụng cách tiếp cận này khi dẫn dắt các đội từ bảy đến mười thành viên."
+      },
+      "sources": [
+        "cv",
+        "grabmate",
+        "lc-foods",
+        "schaeffler"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-031",
+      "category": "strengths-and-working-style",
+      "questions": {
+        "en": {
+          "canonical": "How does My Tam handle disagreements with stakeholders?",
+          "aliases": [
+            "How does she handle stakeholder disagreements?",
+            "How does she approach conflicts?",
+            "How does she handle stakeholder disagreement?",
+            "conflicting stakeholder opinions"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm xử lý bất đồng với stakeholders như thế nào?",
+          "aliases": [
+            "Tâm xử lý bất đồng ra sao?",
+            "Tâm làm gì khi không đồng ý với stakeholder?",
+            "Tam xu ly bat dong voi stakeholders nhu the nao?",
+            "Tam xu ly bat dong ra sao?",
+            "Tam lam gi khi khong dong y voi stakeholder?",
+            "Tâm xử lý bất đồng với stakeholder như thế nào?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam prefers an evidence-based and collaborative approach to disagreements:\n\n- Understands the reasoning behind different perspectives.\n- Evaluates each perspective against business objectives and user needs.\n- Supports recommendations with relevant data and evidence.\n- Works toward a shared decision rather than defending personal opinions.\n\nHer priority is identifying the most suitable solution for the product and its stakeholders.",
+        "vi": "Tâm ưu tiên cách xử lý bất đồng dựa trên bằng chứng và tinh thần hợp tác:\n\n- Tìm hiểu lý do đằng sau các quan điểm khác nhau.\n- Đánh giá từng quan điểm theo mục tiêu kinh doanh và nhu cầu người dùng.\n- Dùng dữ liệu và bằng chứng phù hợp để hỗ trợ đề xuất.\n- Hướng đến quyết định chung thay vì bảo vệ quan điểm cá nhân.\n\nƯu tiên của Tâm là tìm giải pháp phù hợp nhất cho sản phẩm và stakeholders."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-032",
+      "category": "strengths-and-working-style",
+      "questions": {
+        "en": {
+          "canonical": "What motivates My Tam, and what working environment does she prefer?",
+          "aliases": [
+            "What motivates her?",
+            "What working environment does she prefer?",
+            "What work environment does she prefer?",
+            "what motivates her at work?"
+          ]
+        },
+        "vi": {
+          "canonical": "Điều gì tạo động lực cho Tâm và Tâm thích môi trường làm việc nào?",
+          "aliases": [
+            "Điều gì tạo động lực cho Tâm?",
+            "Tâm thích môi trường làm việc nào?",
+            "Dieu gi tao dong luc cho Tam va Tam thich moi truong lam viec nao?",
+            "Dieu gi tao dong luc cho Tam?",
+            "Tam thich moi truong lam viec nao?",
+            "động lực làm việc của Tâm"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam is motivated by solving meaningful problems, learning new skills, and seeing ideas translated into tangible results.\n\nShe values a working environment that encourages:\n\n- Innovation and continuous learning.\n- Ownership and empowerment.\n- Open communication and constructive feedback.\n- Experimentation and evidence-based decisions.\n- A Build–Measure–Learn mindset.\n\nShe enjoys opportunities to challenge herself and contribute beyond her existing knowledge.",
+        "vi": "Tâm có động lực khi giải quyết vấn đề có ý nghĩa, học kỹ năng mới và thấy ý tưởng trở thành kết quả cụ thể.\n\nTâm đề cao môi trường khuyến khích:\n\n- Đổi mới và học hỏi liên tục.\n- Ownership và trao quyền.\n- Giao tiếp cởi mở và phản hồi xây dựng.\n- Thử nghiệm và quyết định dựa trên bằng chứng.\n- Tư duy Build–Measure–Learn.\n\nTâm thích cơ hội thử thách bản thân và đóng góp vượt ra ngoài kiến thức hiện có."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-033",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "What is the AI Ticket Agent project?",
+          "aliases": [
+            "What is AI Ticket Agent?",
+            "Tell me about AI Ticket Agent"
+          ]
+        },
+        "vi": {
+          "canonical": "Dự án AI Ticket Agent là gì?",
+          "aliases": [
+            "Giới thiệu dự án AI Ticket Agent",
+            "AI Ticket Agent giải quyết vấn đề gì?",
+            "Du an AI Ticket Agent la gi?",
+            "Gioi thieu du an AI Ticket Agent",
+            "AI Ticket Agent giai quyet van de gi?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "AI Ticket Agent is My Tam’s graduation project, designed to address fragmented support information and repetitive manual ticket investigation.\n\nThe prototype integrates four core capabilities:\n\n- Knowledge base retrieval.\n- AI-assisted incident investigation.\n- Role verification and human approval.\n- Support communication and knowledge reuse.\n\nBuilt using React, Flask, Python, and the OpenAI API, the prototype was evaluated across 25 incident scenarios covering eight systems and received an A+ academic grade.",
+        "vi": "AI Ticket Agent là đồ án tốt nghiệp của Tâm, nhằm giải quyết tình trạng thông tin hỗ trợ phân tán và điều tra ticket thủ công lặp lại.\n\nPrototype tích hợp bốn chức năng chính:\n\n- Truy xuất knowledge base.\n- Điều tra sự cố với AI.\n- Xác minh vai trò và phê duyệt bởi con người.\n- Giao tiếp hỗ trợ và tái sử dụng tri thức.\n\nPrototype sử dụng React, Flask, Python và OpenAI API, được đánh giá qua 25 kịch bản sự cố thuộc tám hệ thống và đạt điểm A+."
+      },
+      "sources": [
+        "ai-ticket-agent"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-034",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "How does the AI Ticket Agent work?",
+          "aliases": [
+            "What is the AI Ticket Agent workflow?",
+            "Explain the AI Ticket Agent process"
+          ]
+        },
+        "vi": {
+          "canonical": "AI Ticket Agent hoạt động như thế nào?",
+          "aliases": [
+            "Luồng hoạt động AI Ticket Agent là gì?",
+            "AI Ticket Agent xử lý ticket ra sao?",
+            "AI Ticket Agent hoat dong nhu the nao?",
+            "Luong hoat dong AI Ticket Agent la gi?",
+            "AI Ticket Agent xu ly ticket ra sao?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "The AI Ticket Agent follows a structured investigation workflow:\n\n- Retrieves relevant knowledge and incident information.\n- Analyzes potential root causes and recommends actions.\n- Identifies and verifies relevant user roles.\n- Requires human verification before finalizing recommendations.\n- Supports resolution communication and knowledge reuse.\n\nThe solution maintains human oversight to reduce risks associated with inaccurate or uncertain AI-generated outputs.",
+        "vi": "AI Ticket Agent hoạt động theo quy trình điều tra có cấu trúc:\n\n- Truy xuất tri thức và thông tin sự cố liên quan.\n- Phân tích nguyên nhân tiềm năng và đề xuất hành động.\n- Xác định và xác minh vai trò người dùng liên quan.\n- Yêu cầu con người xác minh trước khi hoàn thiện đề xuất.\n- Hỗ trợ truyền đạt phương án xử lý và tái sử dụng tri thức.\n\nGiải pháp duy trì sự giám sát của con người để giảm rủi ro từ kết quả AI thiếu chính xác hoặc chưa chắc chắn."
+      },
+      "sources": [
+        "ai-ticket-agent"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-035",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "What skills did My Tam apply in the AI Ticket Agent project?",
+          "aliases": [
+            "What are the skills applied in AI Ticket Agent?",
+            "What did she learn from AI Ticket Agent?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm áp dụng kỹ năng gì trong AI Ticket Agent?",
+          "aliases": [
+            "Tâm dùng kỹ năng nào trong AI Ticket Agent?",
+            "AI Ticket Agent thể hiện năng lực gì của Tâm?",
+            "Tam ap dung ky nang gi trong AI Ticket Agent?",
+            "Tam dung ky nang nao trong AI Ticket Agent?",
+            "AI Ticket Agent the hien nang luc gi cua Tam?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam combined business analysis and technical implementation:\n\n- **Business Analysis:** AS-IS/TO-BE analysis, requirements definition, and business rules.\n- **System Design:** Process flows, system architecture, and human-in-the-loop workflows.\n- **AI Development:** Knowledge retrieval, prompt engineering, and OpenAI API integration.\n- **Prototyping:** Python, Flask, React, and scenario-based evaluation.\n\nThe project demonstrates her ability to translate an operational business problem into an AI-enabled solution.",
+        "vi": "Tâm kết hợp phân tích nghiệp vụ và triển khai kỹ thuật:\n\n- **Business Analysis:** Phân tích AS-IS/TO-BE, xác định yêu cầu và business rules.\n- **System Design:** Process flow, kiến trúc hệ thống và human-in-the-loop.\n- **AI Development:** Truy xuất tri thức, prompt engineering và tích hợp OpenAI API.\n- **Prototyping:** Python, Flask, React và đánh giá theo kịch bản.\n\nDự án thể hiện khả năng chuyển bài toán vận hành thành giải pháp ứng dụng AI."
+      },
+      "sources": [
+        "ai-ticket-agent"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-036",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "What is cà phuê?",
+          "aliases": [
+            "Tell me about cà phuê",
+            "What is the cà phuê project?"
+          ]
+        },
+        "vi": {
+          "canonical": "cà phuê là gì?",
+          "aliases": [
+            "Giới thiệu dự án cà phuê",
+            "cà phuê giải quyết vấn đề gì?",
+            "ca phue la gi?",
+            "Gioi thieu du an ca phue",
+            "ca phue giai quyet van de gi?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "cà phuê is an AI-powered café finder and seating reservation MVP developed independently by My Tam.\n\nThe project addresses the inconvenience of contacting multiple cafés to check seating availability.\n\nIts proposed customer experience includes:\n\n- Discovering cafés based on personal preferences.\n- Finding suitable available seating.\n- Submitting reservation requests.\n- Receiving confirmation from café partners.\n\nThe prototype covers 25 café branches, 13 brands, and 198 simulated tables, combining real café information with simulated seating data.",
+        "vi": "cà phuê là MVP tìm quán cà phê và đặt chỗ ứng dụng AI do Tâm phát triển độc lập.\n\nDự án giải quyết sự bất tiện khi phải liên hệ nhiều quán để kiểm tra chỗ trống.\n\nTrải nghiệm khách hàng được đề xuất gồm:\n\n- Khám phá quán theo nhu cầu cá nhân.\n- Tìm chỗ trống phù hợp.\n- Gửi yêu cầu đặt chỗ.\n- Nhận xác nhận từ đối tác quán.\n\nPrototype bao gồm 25 chi nhánh, 13 thương hiệu và 198 bàn mô phỏng, kết hợp thông tin quán thật với dữ liệu chỗ ngồi mô phỏng."
+      },
+      "sources": [
+        "cap-hue"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-037",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "How did My Tam apply SQL in cà phuê?",
+          "aliases": [
+            "How does SQL help solve the café seating problem in cà phuê?",
+            "How did she use SQL in cà phuê?",
+            "Explain the cà phuê database design"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm áp dụng SQL trong cà phuê như thế nào?",
+          "aliases": [
+            "SQL giúp giải quyết vấn đề chỗ ngồi trong cà phuê thế nào?",
+            "Tâm thiết kế database cà phuê ra sao?",
+            "Tam ap dung SQL trong ca phue nhu the nao?",
+            "SQL giup giai quyet van de cho ngoi trong ca phue the nao?",
+            "Tam thiet ke database ca phue ra sao?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam applied SQL, PostgreSQL, and Supabase to translate seating availability and reservation requirements into a relational database.\n\n- Designed the database schema and ERD.\n- Established relationships between cafés, seats, customers, and reservations.\n- Implemented SQL migrations and Row-Level Security (RLS).\n- Supported availability checks and reservation status tracking.\n\nThe project demonstrates the practical application of knowledge gained through her SQL for Data Analysis and Business Insights — Coursera certificate.",
+        "vi": "Tâm áp dụng SQL, PostgreSQL và Supabase để chuyển yêu cầu về chỗ trống và đặt chỗ thành cơ sở dữ liệu quan hệ.\n\n- Thiết kế database schema và ERD.\n- Thiết lập quan hệ giữa quán, chỗ ngồi, khách hàng và yêu cầu đặt chỗ.\n- Triển khai SQL migrations và Row-Level Security (RLS).\n- Hỗ trợ kiểm tra chỗ trống và theo dõi trạng thái đặt chỗ.\n\nDự án thể hiện việc áp dụng kiến thức từ chứng chỉ SQL for Data Analysis and Business Insights — Coursera."
+      },
+      "sources": [
+        "cap-hue",
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-038",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "How did My Tam develop cà phuê from an idea into an MVP?",
+          "aliases": [
+            "How did she build cà phuê?",
+            "How was cà phuê developed?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm phát triển cà phuê từ ý tưởng thành MVP như thế nào?",
+          "aliases": [
+            "Tâm xây dựng cà phuê như thế nào?",
+            "Quy trình phát triển MVP cà phuê là gì?",
+            "Tam phat trien ca phue tu y tuong thanh MVP nhu the nao?",
+            "Tam xay dung ca phue nhu the nao?",
+            "Quy trinh phat trien MVP ca phue la gi?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam independently managed the product development process:\n\n- **Problem discovery:** Identified friction in checking café seating availability.\n- **Product definition:** Defined customer and café partner journeys.\n- **MVP scoping:** Prioritized café discovery, availability, and reservation workflows.\n- **Development:** Applied Next.js, TypeScript, Supabase, and AI integration.\n- **Version control and deployment:** Used GitHub and Vercel.\n\nThe project demonstrates her ability to acquire new technical skills and translate business requirements into a functional prototype.",
+        "vi": "Tâm độc lập quản lý quá trình phát triển sản phẩm:\n\n- **Problem discovery:** Xác định bất tiện khi kiểm tra chỗ trống tại quán.\n- **Product definition:** Xác định hành trình khách hàng và đối tác quán.\n- **MVP scoping:** Ưu tiên khám phá quán, kiểm tra chỗ trống và đặt chỗ.\n- **Development:** Áp dụng Next.js, TypeScript, Supabase và tích hợp AI.\n- **Version control và deployment:** Sử dụng GitHub và Vercel.\n\nDự án thể hiện khả năng tiếp thu kỹ năng kỹ thuật mới và chuyển yêu cầu nghiệp vụ thành prototype hoạt động."
+      },
+      "sources": [
+        "cap-hue"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-039",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "What business problems did My Tam address in the LC Foods project?",
+          "aliases": [
+            "What business problems did My Tam solve in the LC Foods project?",
+            "What problems did LC Foods address?",
+            "What is the LC Foods solution?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm giải quyết những vấn đề nghiệp vụ nào trong dự án LC Foods?",
+          "aliases": [
+            "LC Foods giải quyết vấn đề gì?",
+            "Tâm đề xuất giải pháp gì cho LC Foods?",
+            "Tam giai quyet nhung van de nghiep vu nao trong du an LC Foods?",
+            "LC Foods giai quyet van de gi?",
+            "Tam de xuat giai phap gi cho LC Foods?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam identified three key ESG-related procurement gaps affecting sustainability and export compliance:\n\n| Business problem | Proposed solution |\n|---|---|\n| Limited supplier sourcing and traceability information | Supplier Portal and QR-based traceability |\n| Insufficient emissions-related data | Structured ESG data collection and reporting |\n| Fragmented packaging compliance information | SAP-integrated compliance monitoring |\n\nThe proposed solution extended existing SAP S/4HANA capabilities rather than replacing the enterprise system.",
+        "vi": "Tâm xác định ba khoảng trống nghiệp vụ thu mua liên quan ESG, ảnh hưởng đến tính bền vững và tuân thủ xuất khẩu:\n\n| Vấn đề nghiệp vụ | Giải pháp đề xuất |\n|---|---|\n| Thiếu thông tin nguồn cung và truy xuất nhà cung cấp | Supplier Portal và truy xuất bằng QR |\n| Thiếu dữ liệu phát thải | Thu thập và báo cáo dữ liệu ESG có cấu trúc |\n| Thông tin tuân thủ bao bì phân tán | Theo dõi tuân thủ tích hợp SAP |\n\nGiải pháp đề xuất mở rộng khả năng SAP S/4HANA hiện có thay vì thay thế hệ thống doanh nghiệp."
+      },
+      "sources": [
+        "lc-foods"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-040",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "What was My Tam's role in the LC Foods project?",
+          "aliases": [
+            "What did she do in LC Foods?",
+            "What were her contributions to LC Foods?"
+          ]
+        },
+        "vi": {
+          "canonical": "Vai trò của Tâm trong dự án LC Foods là gì?",
+          "aliases": [
+            "Tâm làm gì trong dự án LC Foods?",
+            "Tâm đóng góp gì cho LC Foods?",
+            "Vai tro cua Tam trong du an LC Foods la gi?",
+            "Tam lam gi trong du an LC Foods?",
+            "Tam dong gop gi cho LC Foods?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam served as Project Lead and Procurement Case Owner, leading a 10-member team.\n\nHer key contributions included:\n\n- Analyzing ESG-related procurement problems.\n- Defining AS-IS and TO-BE business processes.\n- Proposing a Supplier Portal and SAP-integrated solution.\n- Evaluating implementation costs, benefits, and risks.\n- Coordinating team deliverables and solution development.\n\nThe project received an A+ academic grade.",
+        "vi": "Tâm là Project Lead và Procurement Case Owner, dẫn dắt đội 10 thành viên.\n\nĐóng góp chính gồm:\n\n- Phân tích vấn đề thu mua liên quan ESG.\n- Xác định quy trình nghiệp vụ AS-IS và TO-BE.\n- Đề xuất Supplier Portal và giải pháp tích hợp SAP.\n- Đánh giá chi phí, lợi ích và rủi ro triển khai.\n- Điều phối deliverables và phát triển giải pháp của nhóm.\n\nDự án đạt điểm A+."
+      },
+      "sources": [
+        "lc-foods"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-041",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "How did My Tam apply Business Analysis in the LC Foods project?",
+          "aliases": [
+            "What BA skills did she apply in LC Foods?",
+            "How did she approach digital transformation in LC Foods?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm áp dụng Business Analysis trong LC Foods như thế nào?",
+          "aliases": [
+            "Tâm áp dụng kỹ năng BA nào trong LC Foods?",
+            "Tâm phân tích nghiệp vụ LC Foods ra sao?",
+            "Tam ap dung Business Analysis trong LC Foods nhu the nao?",
+            "Tam ap dung ky nang BA nao trong LC Foods?",
+            "Tam phan tich nghiep vu LC Foods ra sao?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam applied Business Analysis to connect sustainability requirements with enterprise procurement processes.\n\n- Identified operational gaps and information requirements.\n- Mapped existing and proposed business workflows.\n- Defined functional requirements and solution components.\n- Evaluated integration with existing SAP S/4HANA capabilities.\n- Assessed business benefits, costs, risks, and implementation feasibility.\n\nThe project demonstrates her ability to analyze enterprise problems and propose technology-enabled business transformation.",
+        "vi": "Tâm áp dụng Business Analysis để kết nối yêu cầu phát triển bền vững với quy trình thu mua doanh nghiệp.\n\n- Xác định khoảng trống vận hành và yêu cầu thông tin.\n- Mô hình hóa quy trình hiện tại và đề xuất.\n- Xác định yêu cầu chức năng và thành phần giải pháp.\n- Đánh giá tích hợp với khả năng SAP S/4HANA hiện có.\n- Đánh giá lợi ích, chi phí, rủi ro và tính khả thi triển khai.\n\nDự án thể hiện khả năng phân tích vấn đề doanh nghiệp và đề xuất chuyển đổi nghiệp vụ bằng công nghệ."
+      },
+      "sources": [
+        "lc-foods"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-042",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "What was the Schaeffler project about?",
+          "aliases": [
+            "What is the Schaeffler project?",
+            "Tell me about Schaeffler project"
+          ]
+        },
+        "vi": {
+          "canonical": "Dự án Schaeffler về lĩnh vực gì?",
+          "aliases": [
+            "Giới thiệu dự án Schaeffler",
+            "Dự án Schaeffler là gì?",
+            "Du an Schaeffler ve linh vuc gi?",
+            "Gioi thieu du an Schaeffler",
+            "Du an Schaeffler la gi?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "The Schaeffler project focused on developing an innovation strategy for the EV automotive aftermarket in Vietnam.\n\nMy Tam led a nine-member team to propose E-Guard, a smart EV adapter and companion application.\n\nThe project covered:\n\n- Market research and customer segmentation.\n- Product concept and value proposition.\n- B2B2C business model.\n- Pricing and financial projections.\n- Go-to-market strategy.\n\nThe team received positive feasibility feedback from industry representatives from Schaeffler and VinFast, and achieved an academic grade of 8.5/10.",
+        "vi": "Dự án Schaeffler tập trung xây dựng chiến lược đổi mới cho thị trường hậu mãi ô tô điện tại Việt Nam.\n\nTâm dẫn dắt đội chín thành viên đề xuất E-Guard, bộ chuyển đổi thông minh cho xe điện và ứng dụng đi kèm.\n\nDự án bao gồm:\n\n- Nghiên cứu thị trường và phân khúc khách hàng.\n- Ý tưởng sản phẩm và value proposition.\n- Mô hình B2B2C.\n- Định giá và dự phóng tài chính.\n- Chiến lược go-to-market.\n\nNhóm nhận phản hồi tích cực về tính khả thi từ đại diện ngành thuộc Schaeffler và VinFast, đồng thời đạt điểm 8.5/10."
+      },
+      "sources": [
+        "schaeffler"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-043",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "What go-to-market strategy did My Tam develop for Schaeffler?",
+          "aliases": [
+            "What was the go-to-market strategy for the Schaeffler project?",
+            "What is Schaeffler GTM strategy?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm xây dựng chiến lược go-to-market cho Schaeffler như thế nào?",
+          "aliases": [
+            "Chiến lược GTM của dự án Schaeffler là gì?",
+            "Tâm lập kế hoạch ra thị trường cho Schaeffler ra sao?",
+            "Tam xay dung chien luoc go-to-market cho Schaeffler nhu the nao?",
+            "Chien luoc GTM cua du an Schaeffler la gi?",
+            "Tam lap ke hoach ra thi truong cho Schaeffler ra sao?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam contributed to a proposed 12-month go-to-market strategy consisting of three stages:\n\n- **Trigger — 3 months:** Build market awareness and educate potential customers.\n- **Engage — 3 months:** Generate leads, engage distribution partners, and prepare installers.\n- **Convert — 6 months:** Activate distribution channels and drive commercial adoption.\n\nThe proposed B2B2C distribution strategy included 150 touchpoints across garages and retailers, supported by digital customer acquisition channels.",
+        "vi": "Tâm đóng góp vào chiến lược go-to-market đề xuất trong 12 tháng, gồm ba giai đoạn:\n\n- **Trigger — 3 tháng:** Tăng nhận diện và cung cấp kiến thức cho khách hàng tiềm năng.\n- **Engage — 3 tháng:** Tạo leads, kết nối đối tác phân phối và chuẩn bị đội ngũ lắp đặt.\n- **Convert — 6 tháng:** Kích hoạt kênh phân phối và thúc đẩy tiếp nhận sản phẩm trên thị trường.\n\nChiến lược phân phối B2B2C đề xuất gồm 150 điểm tiếp xúc tại garage và nhà bán lẻ, kết hợp kênh thu hút khách hàng số."
+      },
+      "sources": [
+        "schaeffler"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-044",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "What business model did My Tam propose for Schaeffler?",
+          "aliases": [
+            "What is the Schaeffler project business model?",
+            "What is the business model for E-Guard?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm đề xuất mô hình kinh doanh gì cho Schaeffler?",
+          "aliases": [
+            "Mô hình kinh doanh dự án Schaeffler là gì?",
+            "E-Guard có mô hình kinh doanh gì?",
+            "Tam de xuat mo hinh kinh doanh gi cho Schaeffler?",
+            "Mo hinh kinh doanh du an Schaeffler la gi?",
+            "E-Guard co mo hinh kinh doanh gi?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "The team proposed a B2B2C business model connecting Schaeffler, automotive garages, retailers, and EV owners.\n\nKey strategic components included:\n\n- Customer segmentation and value proposition.\n- Physical distribution and digital marketing channels.\n- Pricing and distributor margin analysis.\n- Partner engagement and installer readiness.\n- Revenue projections and commercialization planning.\n\nThe project demonstrates My Tam’s ability to connect product innovation with market entry and commercial strategy. Financial projections were proposed targets, not realized sales.",
+        "vi": "Nhóm đề xuất mô hình B2B2C kết nối Schaeffler, garage ô tô, nhà bán lẻ và chủ xe điện.\n\nCác thành phần chiến lược chính gồm:\n\n- Phân khúc khách hàng và value proposition.\n- Kênh phân phối vật lý và digital marketing.\n- Phân tích định giá và biên lợi nhuận nhà phân phối.\n- Kết nối đối tác và chuẩn bị đội ngũ lắp đặt.\n- Dự phóng doanh thu và kế hoạch thương mại hóa.\n\nDự án thể hiện khả năng kết nối đổi mới sản phẩm với chiến lược gia nhập thị trường. Dự phóng tài chính là mục tiêu đề xuất, không phải doanh thu thực tế."
+      },
+      "sources": [
+        "schaeffler"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-045",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "What is GrabMate?",
+          "aliases": [
+            "Tell me about GrabMate",
+            "What is the GrabMate project?"
+          ]
+        },
+        "vi": {
+          "canonical": "GrabMate là gì?",
+          "aliases": [
+            "Giới thiệu dự án GrabMate",
+            "GrabMate giải quyết vấn đề gì?",
+            "GrabMate la gi?",
+            "Gioi thieu du an GrabMate",
+            "GrabMate giai quyet van de gi?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "GrabMate is an academic multimodal transportation recommendation prototype designed to address fragmented journey planning between ride-hailing and public transportation.\n\nThe solution combined:\n\n- Location search and geocoding using OpenStreetMap/Nominatim.\n- Machine learning-based transportation cost estimation.\n- Rule-based travel time estimation.\n- Route recommendations based on cost and time.\n\nMy Tam led a seven-member team across four Agile sprints over ten weeks.",
+        "vi": "GrabMate là prototype học thuật đề xuất hành trình đa phương thức, nhằm giải quyết tình trạng lập kế hoạch di chuyển phân tán giữa gọi xe và phương tiện công cộng.\n\nGiải pháp kết hợp:\n\n- Tìm kiếm địa điểm và geocoding bằng OpenStreetMap/Nominatim.\n- Ước tính chi phí di chuyển bằng machine learning.\n- Ước tính thời gian di chuyển theo quy tắc.\n- Đề xuất hành trình dựa trên chi phí và thời gian.\n\nTâm dẫn dắt đội bảy thành viên qua bốn sprint Agile trong mười tuần."
+      },
+      "sources": [
+        "grabmate"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-046",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "How did My Tam manage the GrabMate project?",
+          "aliases": [
+            "How did My Tam use WBS and RACI in GrabMate?",
+            "How did she lead GrabMate?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm quản lý dự án GrabMate như thế nào?",
+          "aliases": [
+            "Tâm dùng WBS và RACI trong GrabMate ra sao?",
+            "Tâm điều phối GrabMate như thế nào?",
+            "Tam quan ly du an GrabMate nhu the nao?",
+            "Tam dung WBS va RACI trong GrabMate ra sao?",
+            "Tam dieu phoi GrabMate nhu the nao?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam managed a seven-member team through four Agile sprints over ten weeks.\n\n- **WBS:** Broke project scope into manageable deliverables and tasks.\n- **RACI:** Defined responsibilities and task ownership.\n- **Sprint planning:** Organized project activities and milestones.\n- **Progress tracking:** Monitored deliverables and coordinated team collaboration.\n\nThese practices supported structured project execution and clear accountability.",
+        "vi": "Tâm quản lý đội bảy thành viên qua bốn sprint Agile trong mười tuần.\n\n- **WBS:** Chia phạm vi dự án thành deliverables và tasks có thể quản lý.\n- **RACI:** Xác định trách nhiệm và người phụ trách.\n- **Sprint planning:** Tổ chức hoạt động và mốc tiến độ.\n- **Progress tracking:** Theo dõi deliverables và điều phối nhóm.\n\nCác phương pháp giúp triển khai dự án có cấu trúc và trách nhiệm rõ ràng."
+      },
+      "sources": [
+        "grabmate"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-047",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "How did My Tam apply data analysis and machine learning in GrabMate?",
+          "aliases": [
+            "What machine learning model did GrabMate use?",
+            "What were the GrabMate model results?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm áp dụng phân tích dữ liệu và machine learning trong GrabMate như thế nào?",
+          "aliases": [
+            "GrabMate dùng model machine learning nào?",
+            "Kết quả mô hình GrabMate là gì?",
+            "Tam ap dung phan tich du lieu va machine learning trong GrabMate nhu the nao?",
+            "GrabMate dung model machine learning nao?",
+            "Ket qua mo hinh GrabMate la gi?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam applied Python, exploratory data analysis, and machine learning to transportation cost estimation.\n\n- Used a dataset of 500 simulated trips.\n- Applied a Random Forest model for cost prediction.\n- Compared model performance against a baseline.\n- Integrated cost estimates into the recommendation logic.\n\nThe model achieved an offline R² of **0.931**, with approximately **36.8% lower MAE** than the baseline.\n\nThese results reflect academic evaluation using simulated data, rather than real-world production performance.",
+        "vi": "Tâm áp dụng Python, EDA và machine learning để ước tính chi phí di chuyển.\n\n- Sử dụng bộ dữ liệu 500 chuyến đi mô phỏng.\n- Áp dụng Random Forest để dự báo chi phí.\n- So sánh hiệu quả model với baseline.\n- Tích hợp kết quả ước tính vào logic đề xuất.\n\nModel đạt R² offline **0.931**, MAE thấp hơn baseline khoảng **36.8%**.\n\nĐây là kết quả đánh giá học thuật trên dữ liệu mô phỏng, không phải hiệu quả hệ thống production thực tế."
+      },
+      "sources": [
+        "grabmate"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-048",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "What is DIGI?",
+          "aliases": [
+            "Tell me about DIGI",
+            "What is the DIGI project?"
+          ]
+        },
+        "vi": {
+          "canonical": "DIGI là gì?",
+          "aliases": [
+            "Giới thiệu dự án DIGI",
+            "DIGI giải quyết vấn đề gì?",
+            "DIGI la gi?",
+            "Gioi thieu du an DIGI",
+            "DIGI giai quyet van de gi?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "DIGI is an EdTech startup project co-founded by My Tam, focusing on digital and AI literacy education for students aged 11–18.\n\nThe solution proposed:\n\n- Bite-sized practical learning content.\n- Gamified lessons and interactive quizzes.\n- Student progress tracking.\n- Parent-oriented learning insights.\n\nThe team conducted research involving 52 students and 15 parents, developed a core MVP, and reached the Top 4 of UII Sandbox 2025.",
+        "vi": "DIGI là dự án startup EdTech do Tâm đồng sáng lập, tập trung giáo dục kỹ năng số và AI literacy cho học sinh từ 11–18 tuổi.\n\nGiải pháp đề xuất gồm:\n\n- Nội dung học thực hành ngắn.\n- Bài học gamification và quiz tương tác.\n- Theo dõi tiến độ học sinh.\n- Thông tin học tập dành cho phụ huynh.\n\nNhóm nghiên cứu với 52 học sinh và 15 phụ huynh, phát triển MVP cốt lõi và đạt Top 4 UII Sandbox 2025."
+      },
+      "sources": [
+        "digi"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-049",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "How did My Tam validate DIGI's product idea and define its roadmap?",
+          "aliases": [
+            "How did she validate DIGI and plan its roadmap?",
+            "What was DIGI validation and roadmap?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm kiểm chứng ý tưởng và xác định roadmap của DIGI như thế nào?",
+          "aliases": [
+            "Tâm validate DIGI và xây dựng roadmap ra sao?",
+            "DIGI kiểm chứng sản phẩm và lập roadmap như thế nào?",
+            "Tam kiem chung y tuong va xac dinh roadmap cua DIGI nhu the nao?",
+            "Tam validate DIGI va xay dung roadmap ra sao?",
+            "DIGI kiem chung san pham va lap roadmap nhu the nao?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam conducted early-stage product validation involving 52 students and 15 parents.\n\nInitial feedback from 14 parents showed:\n\n- **85.7%** considered the content suitable.\n- **78.6%** found the learning experience engaging.\n- **64.3%** expressed willingness to continue.\n\nThese insights informed the product roadmap:\n\n- **MVP:** Core lessons and interactive quizzes.\n- **Beta:** Improved onboarding, engagement, and progress tracking.\n- **Launch:** Subscription and acquisition channel validation.\n- **Expansion:** Institutional partnerships.\n\nThe survey provides early validation evidence, rather than confirmed Product–Market Fit.",
+        "vi": "Tâm kiểm chứng sản phẩm giai đoạn đầu với 52 học sinh và 15 phụ huynh.\n\nPhản hồi ban đầu từ 14 phụ huynh cho thấy:\n\n- **85.7%** đánh giá nội dung phù hợp.\n- **78.6%** thấy trải nghiệm học hấp dẫn.\n- **64.3%** bày tỏ mong muốn tiếp tục.\n\nNhững insight này hỗ trợ xác định roadmap:\n\n- **MVP:** Bài học cốt lõi và quiz tương tác.\n- **Beta:** Cải thiện onboarding, engagement và theo dõi tiến độ.\n- **Launch:** Kiểm chứng subscription và kênh thu hút khách hàng.\n- **Expansion:** Hợp tác với tổ chức giáo dục.\n\nKhảo sát cung cấp bằng chứng kiểm chứng ban đầu, chưa xác nhận Product–Market Fit."
+      },
+      "sources": [
+        "digi"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-050",
+      "category": "portfolio-projects",
+      "questions": {
+        "en": {
+          "canonical": "What business model did My Tam develop for DIGI?",
+          "aliases": [
+            "What is DIGI’s business model?",
+            "How does DIGI plan to make money?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm xây dựng mô hình kinh doanh gì cho DIGI?",
+          "aliases": [
+            "Mô hình kinh doanh DIGI là gì?",
+            "DIGI dự kiến kiếm tiền như thế nào?",
+            "Tam xay dung mo hinh kinh doanh gi cho DIGI?",
+            "Mo hinh kinh doanh DIGI la gi?",
+            "DIGI du kien kiem tien nhu the nao?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam contributed to a proposed B2C subscription-based business model.\n\n- **End users:** Students aged 11–18.\n- **Potential paying customers:** Parents.\n- **Revenue model:** Monthly and annual subscriptions with premium features.\n- **Expansion strategy:** B2B and B2B2C partnerships with educational institutions.\n\nAs Co-founder and Project Lead, she contributed to product discovery, customer validation, MVP development, roadmap planning, and business model definition.",
+        "vi": "Tâm đóng góp vào mô hình B2C subscription được đề xuất.\n\n- **Người dùng cuối:** Học sinh 11–18 tuổi.\n- **Khách hàng trả phí tiềm năng:** Phụ huynh.\n- **Mô hình doanh thu:** Gói đăng ký tháng và năm với tính năng premium.\n- **Chiến lược mở rộng:** Hợp tác B2B và B2B2C với tổ chức giáo dục.\n\nVới vai trò Co-founder và Project Lead, Tâm đóng góp vào product discovery, kiểm chứng khách hàng, phát triển MVP, roadmap và xác định mô hình kinh doanh."
+      },
+      "sources": [
+        "digi"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-051",
+      "category": "research-and-achievements",
+      "questions": {
+        "en": {
+          "canonical": "What research experience does My Tam have?",
+          "aliases": [
+            "What has she researched?",
+            "What are her research topics?",
+            "Academic research experience",
+            "quantitative research experience"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm có kinh nghiệm nghiên cứu như thế nào?",
+          "aliases": [
+            "Tâm đã nghiên cứu những đề tài nào?",
+            "Tâm có kinh nghiệm nghiên cứu khoa học không?",
+            "Tam co kinh nghiem nghien cuu nhu the nao?",
+            "Tam da nghien cuu nhung de tai nao?",
+            "Tam co kinh nghiem nghien cuu khoa hoc khong?",
+            "Kinh nghiệm nghiên cứu khoa học",
+            "nghiên cứu định lượng"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam has conducted quantitative research across technology adoption, consumer behavior, and business sustainability.\n\nHer research topics include:\n\n- Ride-hailing adoption using the UTAUT2 framework.\n- Consumer retention in Buy Now, Pay Later (BNPL) services.\n- Regulatory Technology (RegTech) acceptance.\n- ESG and corporate financial performance.\n\nShe has applied literature reviews, hypothesis development, survey design, statistical analysis, and PLS-SEM using SmartPLS, SPSS, and Python.",
+        "vi": "Tâm thực hiện nghiên cứu định lượng về chấp nhận công nghệ, hành vi người tiêu dùng và phát triển bền vững doanh nghiệp.\n\nCác chủ đề gồm:\n\n- Chấp nhận dịch vụ gọi xe theo UTAUT2.\n- Giữ chân người tiêu dùng trong dịch vụ Buy Now, Pay Later (BNPL).\n- Chấp nhận Regulatory Technology (RegTech).\n- ESG và hiệu quả tài chính doanh nghiệp.\n\nTâm áp dụng tổng quan tài liệu, xây dựng giả thuyết, thiết kế khảo sát, phân tích thống kê và PLS-SEM với SmartPLS, SPSS và Python."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-052",
+      "category": "research-and-achievements",
+      "questions": {
+        "en": {
+          "canonical": "What research methodologies has My Tam applied?",
+          "aliases": [
+            "What research methods does she use?",
+            "Does she have quantitative research experience?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm đã áp dụng những phương pháp nghiên cứu nào?",
+          "aliases": [
+            "Tâm sử dụng phương pháp nghiên cứu gì?",
+            "Tâm có biết PLS-SEM không?",
+            "Tam da ap dung nhung phuong phap nghien cuu nao?",
+            "Tam su dung phuong phap nghien cuu gi?",
+            "Tam co biet PLS-SEM khong?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam has practical experience in quantitative research methodologies:\n\n- Literature review and theoretical framework development.\n- Hypothesis formulation and conceptual model design.\n- Survey design and primary data collection.\n- Exploratory Data Analysis (EDA).\n- Reliability and validity assessment.\n- Partial Least Squares Structural Equation Modeling (PLS-SEM).\n- Statistical interpretation and business implications.\n\nHer research experience supports her structured problem-solving and evidence-based product decision-making.",
+        "vi": "Tâm có kinh nghiệm thực hành các phương pháp nghiên cứu định lượng:\n\n- Tổng quan tài liệu và xây dựng khung lý thuyết.\n- Xây dựng giả thuyết và mô hình nghiên cứu.\n- Thiết kế khảo sát và thu thập dữ liệu sơ cấp.\n- Exploratory Data Analysis (EDA).\n- Đánh giá độ tin cậy và giá trị thang đo.\n- Partial Least Squares Structural Equation Modeling (PLS-SEM).\n- Diễn giải thống kê và hàm ý kinh doanh.\n\nKinh nghiệm nghiên cứu hỗ trợ tư duy giải quyết vấn đề có cấu trúc và quyết định sản phẩm dựa trên bằng chứng."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-053",
+      "category": "research-and-achievements",
+      "questions": {
+        "en": {
+          "canonical": "What awards and achievements has My Tam received?",
+          "aliases": [
+            "What awards has she won?",
+            "What are her awards and achievements?",
+            "Awards",
+            "achievements",
+            "competition recognition"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm đã nhận những giải thưởng và thành tích nào?",
+          "aliases": [
+            "Tâm có những giải thưởng nào?",
+            "Thành tích nổi bật của Tâm là gì?",
+            "Tam da nhan nhung giai thuong va thanh tich nao?",
+            "Tam co nhung giai thuong nao?",
+            "Thanh tich noi bat cua Tam la gi?",
+            "Giải thưởng",
+            "thành tích học thuật và cuộc thi"
+          ]
+        }
+      },
+      "answers": {
+        "en": "- **UEH Young Researcher Award:** Prize B (2025).\n- **CTD Scholars:** Prize C (2024).\n- **UII Sandbox:** Top 4 — DIGI (2025).\n- **SAP BTP Hackathon:** Top 5 in Vietnam (2026).",
+        "vi": "- **UEH Young Researcher Award:** Giải B (2025).\n- **CTD Scholars:** Giải C (2024).\n- **UII Sandbox:** Top 4 — DIGI (2025).\n- **SAP BTP Hackathon:** Top 5 Việt Nam (2026)."
+      },
+      "sources": [
+        "cv",
+        "digi"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-054",
+      "category": "research-and-achievements",
+      "questions": {
+        "en": {
+          "canonical": "How does My Tam apply her research experience to business and product development?",
+          "aliases": [
+            "How does her research help product development?",
+            "How does she use research in business?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm áp dụng kinh nghiệm nghiên cứu vào kinh doanh và phát triển sản phẩm như thế nào?",
+          "aliases": [
+            "Tâm ứng dụng nghiên cứu vào sản phẩm ra sao?",
+            "Kinh nghiệm nghiên cứu hỗ trợ công việc của Tâm thế nào?",
+            "Tam ap dung kinh nghiem nghien cuu vao kinh doanh va phat trien san pham nhu the nao?",
+            "Tam ung dung nghien cuu vao san pham ra sao?",
+            "Kinh nghiem nghien cuu ho tro cong viec cua Tam the nao?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam applies her research mindset to business and product decisions through:\n\n- Identifying problems and formulating hypotheses.\n- Designing user research and collecting relevant evidence.\n- Analyzing qualitative and quantitative data.\n- Evaluating assumptions before proposing solutions.\n- Translating analytical findings into actionable recommendations.\n\nShe applied these capabilities to chatbot adoption analysis at Bosch, product validation at DIGI, and market research in the Schaeffler project.",
+        "vi": "Tâm áp dụng tư duy nghiên cứu vào quyết định kinh doanh và sản phẩm thông qua:\n\n- Xác định vấn đề và xây dựng giả thuyết.\n- Thiết kế nghiên cứu người dùng và thu thập bằng chứng phù hợp.\n- Phân tích dữ liệu định tính và định lượng.\n- Đánh giá giả định trước khi đề xuất giải pháp.\n- Chuyển kết quả phân tích thành đề xuất có thể triển khai.\n\nTâm đã áp dụng các năng lực này trong phân tích mức độ sử dụng chatbot tại Bosch, kiểm chứng sản phẩm DIGI và nghiên cứu thị trường Schaeffler."
+      },
+      "sources": [
+        "cv",
+        "digi",
+        "schaeffler"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-055",
+      "category": "education-and-certifications",
+      "questions": {
+        "en": {
+          "canonical": "What is My Tam's educational background?",
+          "aliases": [
+            "What did she study?",
+            "What is her GPA?",
+            "Where did My Tam graduate from?"
+          ]
+        },
+        "vi": {
+          "canonical": "Trình độ học vấn của Tâm là gì?",
+          "aliases": [
+            "Tâm học ngành gì?",
+            "GPA của Tâm là bao nhiêu?",
+            "Tâm tốt nghiệp trường nào?",
+            "Trinh do hoc van cua Tam la gi?",
+            "Tam hoc nganh gi?",
+            "GPA cua Tam la bao nhieu?",
+            "Tam tot nghiep truong nao?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "**University of Economics Ho Chi Minh City (UEH)**\n\nTechnology & Innovation\n\n- **GPA:** 3.74/4.0\n- **Graduation classification:** Excellent\n\nHer academic background combines business management, technology, innovation, product development, and digital transformation.",
+        "vi": "**Đại học Kinh tế TP.HCM (UEH)**\n\nCông nghệ và Đổi mới sáng tạo\n\n- **GPA:** 3.74/4.0\n- **Xếp loại tốt nghiệp:** Xuất sắc\n\nNền tảng học thuật kết hợp quản trị kinh doanh, công nghệ, đổi mới sáng tạo, phát triển sản phẩm và chuyển đổi số."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-056",
+      "category": "education-and-certifications",
+      "questions": {
+        "en": {
+          "canonical": "What certifications does My Tam hold?",
+          "aliases": [
+            "What professional certifications does My Tam hold?",
+            "What certificates does she have?",
+            "What are her certifications?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm có những chứng chỉ nào?",
+          "aliases": [
+            "Tâm có chứng chỉ gì?",
+            "Các chứng chỉ của Tâm là gì?",
+            "Tam co nhung chung chi nao?",
+            "Tam co chung chi gi?",
+            "Cac chung chi cua Tam la gi?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam holds three certifications that complement her business, product, and technical competencies:\n\n- **Google AI Professional Certificate** — Coursera.\n- **Google Project Management** — Coursera.\n- **SQL for Data Analysis and Business Insights** — Coursera.\n\nShe applies knowledge from these certifications to AI-enabled solutions, project management, and data-driven product development.",
+        "vi": "Tâm sở hữu ba chứng chỉ bổ trợ cho năng lực nghiệp vụ, sản phẩm và kỹ thuật:\n\n- **Google AI Professional Certificate** — Coursera.\n- **Google Project Management** — Coursera.\n- **SQL for Data Analysis and Business Insights** — Coursera.\n\nTâm áp dụng kiến thức từ các chứng chỉ vào giải pháp ứng dụng AI, quản lý dự án và phát triển sản phẩm dựa trên dữ liệu."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-057",
+      "category": "education-and-certifications",
+      "questions": {
+        "en": {
+          "canonical": "What languages does My Tam speak?",
+          "aliases": [
+            "What is her English proficiency?",
+            "Does she speak English?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm sử dụng những ngôn ngữ nào?",
+          "aliases": [
+            "Trình độ tiếng Anh của Tâm thế nào?",
+            "Tâm có biết tiếng Anh không?",
+            "Tam su dung nhung ngon ngu nao?",
+            "Trinh do tieng Anh cua Tam the nao?",
+            "Tam co biet tieng Anh khong?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "| Language | Proficiency |\n|---|---|\n| Vietnamese | Native |\n| English | Professional working proficiency |\n\nShe has experience working with English-language technical documentation, academic research, and professional product development materials.",
+        "vi": "| Ngôn ngữ | Trình độ |\n|---|---|\n| Tiếng Việt | Bản ngữ |\n| Tiếng Anh | Professional working proficiency |\n\nTâm có kinh nghiệm làm việc với tài liệu kỹ thuật, nghiên cứu học thuật và tài liệu phát triển sản phẩm bằng tiếng Anh."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-058",
+      "category": "professional-development",
+      "questions": {
+        "en": {
+          "canonical": "Is My Tam a technical or business-oriented professional?",
+          "aliases": [
+            "Is she more technical or business focused?",
+            "Is she a software engineer or business analyst?",
+            "Is she business or technical oriented?",
+            "technical background"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm thiên về kỹ thuật hay nghiệp vụ?",
+          "aliases": [
+            "Tâm thiên về business hay technical?",
+            "Tâm là người thiên về nghiệp vụ hay công nghệ?",
+            "Tam thien ve ky thuat hay nghiep vu?",
+            "Tam thien ve business hay technical?",
+            "Tam la nguoi thien ve nghiep vu hay cong nghe?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam is a business and product-oriented professional with hands-on technical capabilities.\n\nHer primary strengths are requirements analysis, product discovery, business process improvement, and stakeholder collaboration.\n\nShe complements these competencies with practical experience in SQL, Python, API integration, AI automation, and MVP development.\n\nHer focus is bridging business needs and technical solutions rather than specializing exclusively in software engineering.",
+        "vi": "Tâm định hướng nghiệp vụ và sản phẩm, kết hợp năng lực kỹ thuật thực hành.\n\nThế mạnh chính gồm phân tích yêu cầu, khám phá sản phẩm, cải tiến quy trình nghiệp vụ và phối hợp stakeholders.\n\nTâm bổ trợ các năng lực này bằng kinh nghiệm thực hành SQL, Python, tích hợp API, tự động hóa AI và phát triển MVP.\n\nTâm tập trung kết nối nhu cầu nghiệp vụ với giải pháp kỹ thuật thay vì chuyên sâu hoàn toàn vào kỹ thuật phần mềm."
+      },
+      "sources": [
+        "cv",
+        "cap-hue",
+        "ai-ticket-agent"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-059",
+      "category": "professional-development",
+      "questions": {
+        "en": {
+          "canonical": "Has My Tam independently owned a commercial product?",
+          "aliases": [
+            "Has she owned a commercial product end to end?",
+            "Does she have full commercial product ownership experience?"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm đã độc lập quản lý một sản phẩm thương mại chưa?",
+          "aliases": [
+            "Tâm có kinh nghiệm ownership toàn bộ sản phẩm thương mại không?",
+            "Tâm đã quản lý sản phẩm thương mại từ đầu đến cuối chưa?",
+            "Tam da doc lap quan ly mot san pham thuong mai chua?",
+            "Tam co kinh nghiem ownership toan bo san pham thuong mai khong?",
+            "Tam da quan ly san pham thuong mai tu dau den cuoi chua?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam has owned specific product workstreams at Bosch and taken product ownership responsibilities across startup, academic, and personal projects.\n\nHer experience includes:\n\n- Product discovery and requirements definition.\n- User research and product analytics.\n- Roadmap planning and MVP development.\n- Cross-functional collaboration and delivery support.\n\nFull end-to-end ownership of a commercial product is an area she aims to develop further through her professional career.",
+        "vi": "Tâm đã phụ trách các workstream sản phẩm cụ thể tại Bosch và đảm nhận trách nhiệm Product Ownership trong các dự án startup, học thuật và cá nhân.\n\nKinh nghiệm gồm:\n\n- Product discovery và xác định yêu cầu.\n- Nghiên cứu người dùng và product analytics.\n- Lập roadmap và phát triển MVP.\n- Phối hợp đa chức năng và hỗ trợ delivery.\n\nQuản lý toàn bộ vòng đời sản phẩm thương mại là năng lực Tâm hướng đến phát triển thêm trong sự nghiệp."
+      },
+      "sources": [
+        "cv",
+        "digi",
+        "cap-hue"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    },
+    {
+      "id": "FAQ-060",
+      "category": "professional-development",
+      "questions": {
+        "en": {
+          "canonical": "What professional capabilities is My Tam currently developing?",
+          "aliases": [
+            "What skills is she currently developing?",
+            "What is she learning now?",
+            "What does she want to learn next?",
+            "professional development goals"
+          ]
+        },
+        "vi": {
+          "canonical": "Tâm đang phát triển những năng lực nghề nghiệp nào?",
+          "aliases": [
+            "Tâm đang học thêm kỹ năng gì?",
+            "Tâm đang phát triển năng lực gì?",
+            "Tam dang phat trien nhung nang luc nghe nghiep nao?",
+            "Tam dang hoc them ky nang gi?",
+            "Tam dang phat trien nang luc gi?",
+            "Tâm muốn phát triển kỹ năng gì trong 1–2 năm tới?"
+          ]
+        }
+      },
+      "answers": {
+        "en": "My Tam is currently focusing on developing:\n\n- **Product ownership:** Commercial product strategy, prioritization, and lifecycle management.\n- **Data analytics:** SQL, exploratory data analysis, and product insights.\n- **AI & automation:** LLM applications, context optimization, and AI-enabled business workflows.\n- **Project management:** Scope control, prioritization, and delivery efficiency.\n\nHer goal is to combine strong business understanding with technical capabilities and evidence-based product decisions.",
+        "vi": "Tâm đang tập trung phát triển:\n\n- **Product ownership:** Chiến lược sản phẩm thương mại, ưu tiên và quản lý vòng đời.\n- **Data analytics:** SQL, EDA và product insights.\n- **AI & automation:** Ứng dụng LLM, tối ưu context và quy trình nghiệp vụ ứng dụng AI.\n- **Project management:** Kiểm soát phạm vi, ưu tiên và hiệu quả delivery.\n\nMục tiêu là kết hợp hiểu biết nghiệp vụ với năng lực kỹ thuật và quyết định sản phẩm dựa trên bằng chứng."
+      },
+      "sources": [
+        "cv"
+      ],
+      "status": "approved",
+      "review": {
+        "en": "owner-approved-content",
+        "vi": "translated-from-approved-content",
+        "aliases": "proposed-for-validation"
+      }
+    }
+  ],
+  "compositions": [
+    {
+      "id": "COMPOSE-STRENGTHS-WEAKNESSES",
+      "faq_ids": [
+        "FAQ-027",
+        "FAQ-028"
+      ],
+      "questions": {
+        "en": {
+          "canonical": "What are her strengths and weaknesses?",
+          "aliases": [
+            "What are My Tam's strengths and weaknesses?"
+          ]
+        },
+        "vi": {
+          "canonical": "Điểm mạnh và điểm yếu của Tâm là gì?",
+          "aliases": [
+            "Tâm có điểm mạnh và điểm yếu gì?",
+            "Diem manh va diem yeu cua Tam la gi?",
+            "Tam co diem manh va diem yeu gi?"
+          ]
+        }
+      },
+      "answer_strategy": "concatenate_approved_answers_in_order",
+      "provider_required": false
+    }
+  ]
+}

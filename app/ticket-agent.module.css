@@ -1,0 +1,302 @@
+.caseStudy {
+  --line: #363636;
+  --muted: #bab9b5;
+}
+
+.content {
+  width: min(1100px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.projectInfo {
+  border-top: 1px solid var(--line);
+  padding: 28px 0 40px;
+}
+
+.kicker,
+.metadata dt,
+.branches li strong {
+  color: var(--muted);
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: .12em;
+}
+
+.title {
+  font-size: clamp(32px, 6vw, 62px);
+  line-height: 1.1;
+  margin-top: 8px;
+}
+
+.subtitle {
+  font-size: clamp(17px, 2.5vw, 26px);
+  margin-top: 8px;
+}
+
+.metadata,
+.cards,
+.branches,
+.gallery,
+.metrics {
+  display: grid;
+  gap: 16px;
+}
+
+.metadata {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-block: 24px;
+}
+
+.metadata dd {
+  margin-top: 6px;
+}
+
+.link {
+  display: inline-block;
+  padding-bottom: 3px;
+  border-bottom: 1px solid currentColor;
+}
+
+.section {
+  border-top: 1px solid var(--line);
+  padding: 34px 0 46px;
+}
+
+.section h3 {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  font-size: clamp(22px, 4vw, 38px);
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.section > .kicker {
+  margin-bottom: 8px;
+}
+
+.section h3 span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.section > p {
+  max-width: 72ch;
+  color: var(--muted);
+}
+
+.visual {
+  min-width: 0;
+  margin: 0 0 26px;
+}
+
+.visual button {
+  width: 100%;
+  display: block;
+  cursor: zoom-in;
+  border: 1px solid var(--line);
+  background-color: #111;
+}
+
+.visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.visual figcaption {
+  margin-top: 12px;
+}
+
+.visual figcaption p,
+.cards p {
+  margin-top: 5px;
+  color: var(--muted);
+}
+
+.branches,
+.cards,
+.gallery,
+.workflow,
+.metrics {
+  margin-top: 24px;
+}
+
+.branches,
+.cards {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.cards {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+}
+
+.cards > div,
+.branches li,
+.workflow li {
+  border: 1px solid var(--line);
+  padding: 12px;
+  background: #111;
+}
+
+.cards h4,
+.branches h4,
+.visual strong {
+  font-weight: 700;
+}
+
+.branches ol {
+  display: grid;
+  gap: 20px;
+  grid-template-rows: repeat(4, minmax(64px, auto));
+  margin-top: 12px;
+}
+
+.branches li,
+.workflow li {
+  position: relative;
+}
+
+.branches li strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.branches li:not(:last-child)::after {
+  content: "↓";
+  position: absolute;
+  left: 50%;
+  bottom: -22px;
+  color: var(--muted);
+}
+
+.workflow {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 22px;
+}
+
+.workflow li {
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+
+.workflow li:not(:last-child)::after {
+  content: "→";
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 4px);
+  transform: translateY(-50%);
+  color: var(--muted);
+}
+
+.workflow .review {
+  background: #e8e5d9;
+  color: #141414;
+  border-color: #e8e5d9;
+  font-weight: 700;
+}
+
+.gallery {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.metrics {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+}
+
+.metrics > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding-block: 18px;
+  text-align: center;
+}
+
+.metrics dd {
+  font-size: clamp(36px, 7vw, 72px);
+  line-height: 1;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.metrics dt,
+.note {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.icon {
+  display: block;
+  font-size: 22px;
+}
+
+.dialog {
+  width: min(1400px, calc(100% - 24px));
+  max-width: none;
+  max-height: calc(100dvh - 24px);
+  margin: auto;
+  border: 1px solid #707070;
+  background: #111;
+  color: #eeece2;
+}
+
+.dialog::backdrop {
+  background: #000d;
+}
+
+.dialogHeader {
+  display: flex;
+  position: sticky;
+  top: 0;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: #191919;
+  border-bottom: 1px solid #707070;
+}
+
+.dialogHeader h3 {
+  margin-right: auto;
+  font-weight: 700;
+}
+
+.dialogHeader a,
+.dialogHeader button {
+  flex-shrink: 0;
+  padding: 7px;
+}
+
+.dialogHeader button {
+  border: 1px solid #707070;
+  cursor: pointer;
+}
+
+.dialogImage {
+  overflow: auto;
+}
+
+.dialogImage img {
+  width: 100%;
+  height: auto;
+  min-width: 840px;
+}
+
+@media (max-width: 650px) {
+  .content { width: calc(100% - 32px); }
+  .metadata, .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .branches, .gallery, .workflow { grid-template-columns: 1fr; }
+  .workflow li:not(:last-child)::after {
+    content: "↓";
+    top: auto;
+    bottom: -23px;
+    left: 50%;
+    transform: none;
+  }
+  .dialogHeader { flex-wrap: wrap; }
+}

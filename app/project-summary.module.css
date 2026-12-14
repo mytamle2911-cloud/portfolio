@@ -1,0 +1,112 @@
+.section {
+  width: min(1240px, calc(100% - 48px));
+  margin-inline: auto;
+  padding-block: clamp(44px, 6vw, 92px);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.section h2 {
+  margin: 0 0 28px;
+  color: #eeece2;
+  font-size: clamp(30px, 4.5vw, 62px);
+  line-height: 1;
+  letter-spacing: -.045em;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  isolation: isolate;
+}
+
+.card {
+  --tilt: -4deg;
+  position: relative;
+  min-width: 0;
+  border-radius: 11px;
+  background: var(--card-paper);
+  color: var(--card-ink);
+  transition: transform 230ms ease, opacity 230ms ease, box-shadow 230ms ease;
+}
+
+.card:nth-child(even) { --tilt: 3deg; }
+.card[data-project="ai-ticket-agent"] { --card-paper: #9ce0b9; --card-ink: #0b3028; }
+.card[data-project="ca-phue"] { --card-paper: #542c2d; --card-ink: #bdf3f4; }
+.card[data-project="lc-foods"] { --card-paper: #ff6266; --card-ink: #2b1011; }
+.card[data-project="schaeffler"] { --card-paper: #123d25; --card-ink: #f0faee; }
+.card[data-project="grabmate"] { --card-paper: #00d16c; --card-ink: #092419; }
+.card[data-project="digi"] { --card-paper: #bfdfff; --card-ink: #122948; }
+
+.card a {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  height: 100%;
+  gap: 8px;
+  padding: clamp(10px, 1.2vw, 17px);
+  border-radius: inherit;
+  color: inherit;
+  text-decoration: none;
+}
+
+.card a:focus-visible { outline: 2px solid #f6f0de; outline-offset: 4px; }
+.card img, .route {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 5px;
+  display: block;
+}
+
+.card h3 { margin: 4px 0 0; font-size: clamp(17px, 1.7vw, 25px); line-height: 1.08; font-weight: 700; }
+.card p { margin: 0; font-size: 14px; line-height: 1.35; }
+.arrow { justify-self: end; font-size: 19px; line-height: 1; }
+
+.route {
+  position: relative;
+  overflow: hidden;
+  background: #092419 repeating-linear-gradient(135deg, transparent 0 16px, #ffffff10 17px 18px);
+  color: #00d16c;
+}
+
+.route::before {
+  content: "";
+  position: absolute;
+  inset: 24% 24% 24%;
+  border: 3px solid;
+  border-left: 0;
+  border-bottom: 0;
+  border-radius: 0 14px 0 0;
+}
+.route i { position: absolute; width: 12px; aspect-ratio: 1; border: 2px solid; background: #092419; border-radius: 50%; }
+.route i:nth-child(1) { top: 24%; left: 24%; translate: -50% -40%; }
+.route i:nth-child(2) { top: 24%; right: 36%; translate: 50% -40%; }
+.route i:nth-child(3) { bottom: 24%; right: 24%; translate: 40% 50%; }
+
+.cards:has(.card a:focus-visible) .card:not(:focus-within) { opacity: .72; }
+.card:focus-within { z-index: 1; transform: translateY(-6px) scale(1.035); }
+
+@media (min-width: 1060px) {
+  .cards { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; padding: 15px 14px 10px; }
+  .card { transform: rotate(var(--tilt)); }
+  .card:focus-within { transform: translateY(-10px) scale(1.06); }
+}
+
+@media (hover: hover) {
+  .cards:has(.card:hover) .card:not(:hover):not(:focus-within) { opacity: .72; }
+  .card:hover { z-index: 2; transform: translateY(-10px) scale(1.06); box-shadow: 0 10px 22px #0009; }
+}
+
+@media (max-width: 580px) {
+  .section { width: calc(100% - 36px); }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card { transition: none; }
+  .card:hover, .card:focus-within { transform: none; }
+}

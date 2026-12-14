@@ -1,0 +1,34 @@
+digraph Process {
+  graph [bgcolor="#0b110e", fontname="Arial", pad=".25", nodesep=".27", ranksep=".43", compound=true, newrank=true]
+  node [shape=box, style="filled,rounded", fillcolor="#132019", color="#496355", fontcolor="#eff8f2", fontname="Arial", fontsize=15, margin=".14,.1"]
+  edge [color="#b2d2bf", fontcolor="#f0faf4", fontname="Arial", fontsize=14, penwidth=1.45, arrowsize=.85]
+  subgraph cluster_investigation {
+    label="01   AI-assisted investigation"; style=rounded; color="#355845"; fontcolor="#eff8f2"
+    start [label="Start", shape=oval]; select [label="Select ticket"]; investigate [label="AI investigation"]
+    validation [label="Validation issue?", shape=diamond]; exception [label="Exception: review, clarify\nor retry", color="#c0876b"]
+    findings [label="Review AI findings"]; accepted [label="Resolution accepted?", shape=diamond]; chat [label="AI chat and clarification"]
+    start -> select -> investigate -> validation
+    validation -> exception [label="Yes", color="#e1aa89", style=dashed]; validation -> findings [label="No"]
+    exception -> findings -> accepted; accepted -> chat [label="No", style=dashed]; chat -> findings
+  }
+  subgraph cluster_resolution {
+    label="02   Resolution & communication"; style=rounded; color="#355845"; fontcolor="#eff8f2"
+    contact [label="Customer communication"]; time [label="Suggested contact time"]; email [label="AI email draft"]
+    confirm [label="✓  L2 confirms resolution\nand updates ticket status", fillcolor="#1c3b2a", color="#82d6a8"]
+    {rank=same; time; email}
+    contact -> time; contact -> email; time -> confirm; email -> confirm
+  }
+  subgraph cluster_knowledge {
+    label="03   Knowledge management"; style=rounded; color="#355845"; fontcolor="#eff8f2"
+    create [label="Create knowledge?", shape=diamond]; draft [label="Generate knowledge draft"]; duplicate [label="Duplicate detected?", shape=diamond]
+    popup [label="Review existing knowledge\nor continue"]; save [label="Save draft"]; saved [label="Save successful?", shape=diamond]
+    approval [label="✓  L2 review and approval", fillcolor="#1c3b2a", color="#82d6a8"]; failure [label="Save failed\nPreserve edits and retry", color="#c0876b"]; end [label="End", shape=oval]
+    create -> draft [label="Yes"]; create -> end [label="No"]
+    draft -> duplicate; duplicate -> popup [label="Yes"]; duplicate -> save [label="No"]
+    popup -> save [label="Continue"]; popup -> end [label="Cancel", style=dashed]; save -> saved
+    saved -> approval [label="Yes"]; saved -> failure [label="No", color="#e1aa89", style=dashed]; approval -> end
+    failure -> save [label="Retry", style=dashed, color="#e1aa89", constraint=false]
+  }
+  accepted -> contact [label="Yes"]; confirm -> create
+  {rank=same; start; contact; create}
+}
